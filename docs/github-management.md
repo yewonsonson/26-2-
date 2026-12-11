@@ -1,6 +1,6 @@
 # GitHub 저장소 관리
 
-원격 저장소: https://github.com/yewonsonson/26-2-
+원격 저장소: https://github.com/yewonsonson/26-2-industry-project
 
 ## 정리 기준
 
@@ -19,7 +19,7 @@ GitHub 연결 권한이 유지되면 Codex에게 이 저장소를 지정해 READ
 로컬에서 시작할 경우:
 
 ```bash
-git clone https://github.com/yewonsonson/26-2-.git
+git clone https://github.com/yewonsonson/26-2-industry-project.git
 ```
 
 변경 사항을 push하려면 권한 있는 계정의 GitHub 인증이 필요하다. 인증 토큰이나 비밀번호를 README·코드에 넣지 않는다. 공개용 이력에는 GitHub의 이메일 비공개용 주소를 사용한다.
