@@ -1,0 +1,485 @@
+{
+  "status": "completed",
+  "plan_sha256": "b9976e0ff47e7f6a96624a3bf8926020dd4805e35a22d37cc7e10670bee98da3",
+  "models": [
+    {
+      "model_id": "noaug_seed1",
+      "condition": "noaug",
+      "seed": 1,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 47,
+      "success_rate": 0.94
+    },
+    {
+      "model_id": "noaug_seed1",
+      "condition": "noaug",
+      "seed": 1,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 33,
+      "success_rate": 0.66
+    },
+    {
+      "model_id": "noaug_seed2",
+      "condition": "noaug",
+      "seed": 2,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 42,
+      "success_rate": 0.84
+    },
+    {
+      "model_id": "noaug_seed2",
+      "condition": "noaug",
+      "seed": 2,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 24,
+      "success_rate": 0.48
+    },
+    {
+      "model_id": "noaug_seed3",
+      "condition": "noaug",
+      "seed": 3,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 37,
+      "success_rate": 0.74
+    },
+    {
+      "model_id": "noaug_seed3",
+      "condition": "noaug",
+      "seed": 3,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 21,
+      "success_rate": 0.42
+    },
+    {
+      "model_id": "shuffled_seed1",
+      "condition": "shuffled",
+      "seed": 1,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 42,
+      "success_rate": 0.84
+    },
+    {
+      "model_id": "shuffled_seed1",
+      "condition": "shuffled",
+      "seed": 1,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 38,
+      "success_rate": 0.76
+    },
+    {
+      "model_id": "shuffled_seed2",
+      "condition": "shuffled",
+      "seed": 2,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 33,
+      "success_rate": 0.66
+    },
+    {
+      "model_id": "shuffled_seed2",
+      "condition": "shuffled",
+      "seed": 2,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 41,
+      "success_rate": 0.82
+    },
+    {
+      "model_id": "shuffled_seed3",
+      "condition": "shuffled",
+      "seed": 3,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 46,
+      "success_rate": 0.92
+    },
+    {
+      "model_id": "shuffled_seed3",
+      "condition": "shuffled",
+      "seed": 3,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 46,
+      "success_rate": 0.92
+    },
+    {
+      "model_id": "brightening_seed1",
+      "condition": "brightening",
+      "seed": 1,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 20,
+      "success_rate": 0.4
+    },
+    {
+      "model_id": "brightening_seed1",
+      "condition": "brightening",
+      "seed": 1,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 24,
+      "success_rate": 0.48
+    },
+    {
+      "model_id": "brightening_seed2",
+      "condition": "brightening",
+      "seed": 2,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 6,
+      "success_rate": 0.12
+    },
+    {
+      "model_id": "brightening_seed2",
+      "condition": "brightening",
+      "seed": 2,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 19,
+      "success_rate": 0.38
+    },
+    {
+      "model_id": "brightening_seed3",
+      "condition": "brightening",
+      "seed": 3,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 30,
+      "success_rate": 0.6
+    },
+    {
+      "model_id": "brightening_seed3",
+      "condition": "brightening",
+      "seed": 3,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 24,
+      "success_rate": 0.48
+    },
+    {
+      "model_id": "darkening_seed1",
+      "condition": "darkening",
+      "seed": 1,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 0,
+      "success_rate": 0.0
+    },
+    {
+      "model_id": "darkening_seed1",
+      "condition": "darkening",
+      "seed": 1,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 15,
+      "success_rate": 0.3
+    },
+    {
+      "model_id": "darkening_seed2",
+      "condition": "darkening",
+      "seed": 2,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 0,
+      "success_rate": 0.0
+    },
+    {
+      "model_id": "darkening_seed2",
+      "condition": "darkening",
+      "seed": 2,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 8,
+      "success_rate": 0.16
+    },
+    {
+      "model_id": "darkening_seed3",
+      "condition": "darkening",
+      "seed": 3,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 0,
+      "success_rate": 0.0
+    },
+    {
+      "model_id": "darkening_seed3",
+      "condition": "darkening",
+      "seed": 3,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 5,
+      "success_rate": 0.1
+    },
+    {
+      "model_id": "mixed_seed1",
+      "condition": "mixed",
+      "seed": 1,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 43,
+      "success_rate": 0.86
+    },
+    {
+      "model_id": "mixed_seed1",
+      "condition": "mixed",
+      "seed": 1,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 42,
+      "success_rate": 0.84
+    },
+    {
+      "model_id": "mixed_seed2",
+      "condition": "mixed",
+      "seed": 2,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 37,
+      "success_rate": 0.74
+    },
+    {
+      "model_id": "mixed_seed2",
+      "condition": "mixed",
+      "seed": 2,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 28,
+      "success_rate": 0.56
+    },
+    {
+      "model_id": "mixed_seed3",
+      "condition": "mixed",
+      "seed": 3,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 43,
+      "success_rate": 0.86
+    },
+    {
+      "model_id": "mixed_seed3",
+      "condition": "mixed",
+      "seed": 3,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 38,
+      "success_rate": 0.76
+    },
+    {
+      "model_id": "sigma002_seed1",
+      "condition": "sigma002",
+      "seed": 1,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 48,
+      "success_rate": 0.96
+    },
+    {
+      "model_id": "sigma002_seed1",
+      "condition": "sigma002",
+      "seed": 1,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 38,
+      "success_rate": 0.76
+    },
+    {
+      "model_id": "sigma002_seed2",
+      "condition": "sigma002",
+      "seed": 2,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 35,
+      "success_rate": 0.7
+    },
+    {
+      "model_id": "sigma002_seed2",
+      "condition": "sigma002",
+      "seed": 2,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 30,
+      "success_rate": 0.6
+    },
+    {
+      "model_id": "sigma002_seed3",
+      "condition": "sigma002",
+      "seed": 3,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 44,
+      "success_rate": 0.88
+    },
+    {
+      "model_id": "sigma002_seed3",
+      "condition": "sigma002",
+      "seed": 3,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 36,
+      "success_rate": 0.72
+    },
+    {
+      "model_id": "sigma010_seed1",
+      "condition": "sigma010",
+      "seed": 1,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 41,
+      "success_rate": 0.82
+    },
+    {
+      "model_id": "sigma010_seed1",
+      "condition": "sigma010",
+      "seed": 1,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 35,
+      "success_rate": 0.7
+    },
+    {
+      "model_id": "sigma010_seed2",
+      "condition": "sigma010",
+      "seed": 2,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 44,
+      "success_rate": 0.88
+    },
+    {
+      "model_id": "sigma010_seed2",
+      "condition": "sigma010",
+      "seed": 2,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 38,
+      "success_rate": 0.76
+    },
+    {
+      "model_id": "sigma010_seed3",
+      "condition": "sigma010",
+      "seed": 3,
+      "lighting": "native",
+      "trials": 50,
+      "successes": 50,
+      "success_rate": 1.0
+    },
+    {
+      "model_id": "sigma010_seed3",
+      "condition": "sigma010",
+      "seed": 3,
+      "lighting": "external_lighting",
+      "trials": 50,
+      "successes": 43,
+      "success_rate": 0.86
+    }
+  ],
+  "conditions": [
+    {
+      "condition": "noaug",
+      "lighting": "native",
+      "n_training_seeds": 3,
+      "mean_success_rate": 0.84,
+      "seed_sample_sd": 0.09999999999999998
+    },
+    {
+      "condition": "noaug",
+      "lighting": "external_lighting",
+      "n_training_seeds": 3,
+      "mean_success_rate": 0.52,
+      "seed_sample_sd": 0.12489995996796799
+    },
+    {
+      "condition": "shuffled",
+      "lighting": "native",
+      "n_training_seeds": 3,
+      "mean_success_rate": 0.8066666666666666,
+      "seed_sample_sd": 0.13316656236958785
+    },
+    {
+      "condition": "shuffled",
+      "lighting": "external_lighting",
+      "n_training_seeds": 3,
+      "mean_success_rate": 0.8333333333333334,
+      "seed_sample_sd": 0.08082903768654763
+    },
+    {
+      "condition": "brightening",
+      "lighting": "native",
+      "n_training_seeds": 3,
+      "mean_success_rate": 0.37333333333333335,
+      "seed_sample_sd": 0.24110855093366831
+    },
+    {
+      "condition": "brightening",
+      "lighting": "external_lighting",
+      "n_training_seeds": 3,
+      "mean_success_rate": 0.44666666666666666,
+      "seed_sample_sd": 0.05773502691896256
+    },
+    {
+      "condition": "darkening",
+      "lighting": "native",
+      "n_training_seeds": 3,
+      "mean_success_rate": 0.0,
+      "seed_sample_sd": 0.0
+    },
+    {
+      "condition": "darkening",
+      "lighting": "external_lighting",
+      "n_training_seeds": 3,
+      "mean_success_rate": 0.18666666666666668,
+      "seed_sample_sd": 0.10263202878893768
+    },
+    {
+      "condition": "mixed",
+      "lighting": "native",
+      "n_training_seeds": 3,
+      "mean_success_rate": 0.82,
+      "seed_sample_sd": 0.06928203230275509
+    },
+    {
+      "condition": "mixed",
+      "lighting": "external_lighting",
+      "n_training_seeds": 3,
+      "mean_success_rate": 0.72,
+      "seed_sample_sd": 0.14422205101855953
+    },
+    {
+      "condition": "sigma002",
+      "lighting": "native",
+      "n_training_seeds": 3,
+      "mean_success_rate": 0.8466666666666667,
+      "seed_sample_sd": 0.13316656236958788
+    },
+    {
+      "condition": "sigma002",
+      "lighting": "external_lighting",
+      "n_training_seeds": 3,
+      "mean_success_rate": 0.6933333333333334,
+      "seed_sample_sd": 0.08326663997864532
+    },
+    {
+      "condition": "sigma010",
+      "lighting": "native",
+      "n_training_seeds": 3,
+      "mean_success_rate": 0.9,
+      "seed_sample_sd": 0.09165151389911683
+    },
+    {
+      "condition": "sigma010",
+      "lighting": "external_lighting",
+      "n_training_seeds": 3,
+      "mean_success_rate": 0.7733333333333333,
+      "seed_sample_sd": 0.08082903768654762
+    }
+  ],
+  "interpretation": "50 shared fresh initial states, one execution per model/lighting/state; three training seeds; published-rule adaptation"
+}

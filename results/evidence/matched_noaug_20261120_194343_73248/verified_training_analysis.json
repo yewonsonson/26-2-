@@ -1,0 +1,43 @@
+{
+  "status": "three_matched_noaug_models_verified",
+  "source": "<LOCAL_SOURCE_PATH>",
+  "source_sha256": "54d5c19f6498b7bebb0fbb31b5e0fa3f4e6b21c030e93393e23682bc8061cb22",
+  "models": 3,
+  "train_epoch_records": 150,
+  "validation_epoch_records": 150,
+  "total_updates": 15000,
+  "settings_match_existing_models": true,
+  "source_data_audit": "Server-recorded image/action/state preservation; HDF5 and weights are not in downloaded ZIP",
+  "checkpoint_note": "Recorded hashes/validation checked against logs; actual checkpoints will be rehashed on server before common evaluation",
+  "rows": [
+    {
+      "seed": 1,
+      "final_train_mse": 0.005777280472684652,
+      "final_validation_mse": 0.04537234017625451,
+      "seconds": 159.346288,
+      "last10_validation_mse_mean": 0.03984338073525578
+    },
+    {
+      "seed": 2,
+      "final_train_mse": 0.005937564845662564,
+      "final_validation_mse": 0.04114835131913423,
+      "seconds": 164.37377,
+      "last10_validation_mse_mean": 0.031183081110939384
+    },
+    {
+      "seed": 3,
+      "final_train_mse": 0.009600874541793019,
+      "final_validation_mse": 0.05845073908567429,
+      "seconds": 155.21661,
+      "last10_validation_mse_mean": 0.04890533200930804
+    }
+  ],
+  "summary": {
+    "mean_final_train_mse": 0.007105239953380078,
+    "mean_final_validation_mse": 0.04832381019368768,
+    "seed_sd_final_validation_mse": 0.00902089447082627,
+    "mean_last10_validation_mse": 0.03997726461850107,
+    "training_seconds": 478.936668
+  },
+  "success_rates_measured": false
+}

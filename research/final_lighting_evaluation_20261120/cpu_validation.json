@@ -1,0 +1,23 @@
+{
+  "status": "synthetic_cpu_checks_passed",
+  "check_script_sha256": "da2b2161b3b6fcfd6527dac08a4fe94f0c1966cac4000cb8262a10ce42136773",
+  "evaluator_sha256": "58149600e3ef2248be71e28f61fe30513e3529b801041d4644f681aadb2bea00",
+  "checked": [
+    "12/2100 unique plans",
+    "balanced paired lighting order",
+    "separate smoke/main states",
+    "state and RGB mismatch rejection",
+    "policy failures retained",
+    "pause/resume without replay",
+    "metadata mutation isolated",
+    "incomplete/extra/changed-model results rejected",
+    "summary and ZIP collection"
+  ],
+  "not_tested": [
+    "real fresh-state generation",
+    "server filesystem",
+    "CUDA checkpoint inference",
+    "MuJoCo renderer",
+    "research performance"
+  ]
+}

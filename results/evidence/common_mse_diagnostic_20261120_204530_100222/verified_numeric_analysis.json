@@ -1,0 +1,10 @@
+{
+  "status": "verified",
+  "source_sha256": "38b50371d591ffe30b8aca861b76ef300ad683869386b34561472ccb15d9f70f",
+  "original_max_abs": 0.0004957616329193115,
+  "fp32_max_abs": 1.430511474609375e-06,
+  "reduction_ratio": 346.5625,
+  "scope": "One model, two development validation chunks; strict precision does not prove all models pass",
+  "arrays_recomputed": true,
+  "preprocessing_reported_exact": true
+}

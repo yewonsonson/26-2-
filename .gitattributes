@@ -1,0 +1,3 @@
+# Preserve byte identity across platforms; manifests contain SHA256 checksums.
+* -text
+*.png binary

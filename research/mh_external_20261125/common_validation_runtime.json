@@ -1,0 +1,16 @@
+{
+  "python": "/path/to/research-project/.venv/bin/python",
+  "torch": "2.9.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GB10",
+  "bc_sha256": "97e4388314760c42456a647a11a4a8d270746500687d012fe25357dc1c31873a",
+  "policy_nets_sha256": "8b74798ed8651ba19208dd8aed6250d03d78a5e28837254d57642be9ce944892",
+  "obs_utils_sha256": "3047867e5bf37e1315f616a22be60305b4fa72335791a8efe755eab61e9bf6e4",
+  "evaluator_sha256": "819d59de2e17e466a11d4a99a3e547e8742f3937a1d6a0349299729b648d297d",
+  "precision_policy": {
+    "matmul_precision": "highest",
+    "matmul_tf32": false,
+    "cudnn_tf32": false,
+    "cudnn_benchmark": false
+  }
+}

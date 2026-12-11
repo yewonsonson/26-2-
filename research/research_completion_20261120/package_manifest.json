@@ -1,0 +1,45 @@
+{
+  "package": "research_completion_20261120",
+  "files": {
+    "check_completion_cpu.py": {
+      "bytes": 7693,
+      "sha256": "2389cb77ed277f105a18ef7e00ecf8d74d62b9b5ac8ab9180d0e779602811cdb"
+    },
+    "cpu_validation.json": {
+      "bytes": 748,
+      "sha256": "a4e693357ba6939752cbe282491651334bd7f82618767ac8043a71553abdf21f"
+    },
+    "external_lighting_rules.py": {
+      "bytes": 1513,
+      "sha256": "8aca88143ce09456a843077d390e548a3c9b699534a62824a5da0d853f5c22ee"
+    },
+    "matched_noaug.py": {
+      "bytes": 21172,
+      "sha256": "c38b7c740b9a36127431640ad0d4341c1a331d39a463b2cff7b64a8c9a927990"
+    },
+    "probe_external_lighting.py": {
+      "bytes": 8441,
+      "sha256": "ee04dfe795c83dccb9a209611806d287eea41bdc573bac658e312a7138b5526f"
+    },
+    "README.md": {
+      "bytes": 6596,
+      "sha256": "2b57fe8352fcc44087a85278595c9d73b122cf3b4f1e359872da6ca131fe77eb"
+    },
+    "run_completion.sh": {
+      "bytes": 741,
+      "sha256": "99813b6c93d069ace2518e48c4fe593b898ce492f5219ea8eb94de1d39521631"
+    },
+    "upstream/saga_utils.py.source.txt": {
+      "bytes": 4137,
+      "sha256": "542701928faf848ffc7c30eb3444ca3c5b76a6123657692b59fe35a51309643b"
+    },
+    "upstream/source_provenance.json": {
+      "bytes": 329,
+      "sha256": "03c292cf188a764f5b8a116a10ef20a7f427b7e83347019a7c57b5cc1bb339bb"
+    },
+    "verify_package.py": {
+      "bytes": 602,
+      "sha256": "b6edc5869a8240a83e4ddc82f1299ea946e4ab3381bbc83eeedad6de99823e68"
+    }
+  }
+}

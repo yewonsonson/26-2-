@@ -1,0 +1,226 @@
+{
+  "source_folder": "<LOCAL_SOURCE_PATH>",
+  "rows": 250,
+  "cases": 50,
+  "initial_observations_match_all_models": true,
+  "maximum_initial_state_error": 0.0,
+  "unique_initial_cases": 50,
+  "archive_cases_without_ep_meta": 50,
+  "models": {
+    "baseline50": {
+      "successes": 43,
+      "trials": 50,
+      "success_rate": 0.86,
+      "wilson95": [
+        0.7381380628941446,
+        0.9304916657298371
+      ],
+      "mean_success_steps": 42.46511627906977,
+      "median_success_steps": 40,
+      "failure_termination": {
+        "horizon": 7
+      },
+      "failure_steps": [
+        400
+      ],
+      "videos_recorded": 9,
+      "videos_missing": []
+    },
+    "fixed50": {
+      "successes": 39,
+      "trials": 50,
+      "success_rate": 0.78,
+      "wilson95": [
+        0.6475845041874634,
+        0.8724608402978559
+      ],
+      "mean_success_steps": 55.15384615384615,
+      "median_success_steps": 49,
+      "failure_termination": {
+        "horizon": 11
+      },
+      "failure_steps": [
+        400
+      ],
+      "videos_recorded": 11,
+      "videos_missing": []
+    },
+    "random50": {
+      "successes": 34,
+      "trials": 50,
+      "success_rate": 0.68,
+      "wilson95": [
+        0.5418970269185592,
+        0.7924178373934316
+      ],
+      "mean_success_steps": 48.1764705882353,
+      "median_success_steps": 44.0,
+      "failure_termination": {
+        "horizon": 16
+      },
+      "failure_steps": [
+        400
+      ],
+      "videos_recorded": 16,
+      "videos_missing": []
+    },
+    "fixed40": {
+      "successes": 38,
+      "trials": 50,
+      "success_rate": 0.76,
+      "wilson95": [
+        0.6258731624205708,
+        0.8570260860300828
+      ],
+      "mean_success_steps": 43.973684210526315,
+      "median_success_steps": 41.5,
+      "failure_termination": {
+        "horizon": 12
+      },
+      "failure_steps": [
+        400
+      ],
+      "videos_recorded": 12,
+      "videos_missing": []
+    },
+    "random40": {
+      "successes": 45,
+      "trials": 50,
+      "success_rate": 0.9,
+      "wilson95": [
+        0.7863976856252035,
+        0.9565242350681096
+      ],
+      "mean_success_steps": 49.13333333333333,
+      "median_success_steps": 42,
+      "failure_termination": {
+        "horizon": 5
+      },
+      "failure_steps": [
+        400
+      ],
+      "videos_recorded": 7,
+      "videos_missing": []
+    }
+  },
+  "random40_to_random50": {
+    "lost_cases": [
+      "demo_0",
+      "demo_1",
+      "demo_2",
+      "demo_7",
+      "demo_10",
+      "demo_22",
+      "demo_24",
+      "demo_31",
+      "demo_38",
+      "demo_41",
+      "demo_44",
+      "demo_45",
+      "demo_48"
+    ],
+    "gained_cases": [
+      "demo_36",
+      "demo_40"
+    ],
+    "both_success": [
+      "demo_3",
+      "demo_4",
+      "demo_5",
+      "demo_6",
+      "demo_8",
+      "demo_9",
+      "demo_11",
+      "demo_12",
+      "demo_13",
+      "demo_14",
+      "demo_15",
+      "demo_16",
+      "demo_17",
+      "demo_18",
+      "demo_20",
+      "demo_21",
+      "demo_23",
+      "demo_25",
+      "demo_26",
+      "demo_27",
+      "demo_29",
+      "demo_32",
+      "demo_33",
+      "demo_34",
+      "demo_35",
+      "demo_37",
+      "demo_39",
+      "demo_42",
+      "demo_43",
+      "demo_46",
+      "demo_47",
+      "demo_49"
+    ],
+    "both_fail": [
+      "demo_19",
+      "demo_28",
+      "demo_30"
+    ]
+  },
+  "fixed40_to_fixed50": {
+    "lost_cases": [
+      "demo_17",
+      "demo_19",
+      "demo_20",
+      "demo_28",
+      "demo_31",
+      "demo_44"
+    ],
+    "gained_cases": [
+      "demo_4",
+      "demo_7",
+      "demo_13",
+      "demo_30",
+      "demo_35",
+      "demo_36",
+      "demo_40"
+    ],
+    "both_success": [
+      "demo_2",
+      "demo_3",
+      "demo_5",
+      "demo_6",
+      "demo_8",
+      "demo_9",
+      "demo_10",
+      "demo_11",
+      "demo_12",
+      "demo_14",
+      "demo_15",
+      "demo_16",
+      "demo_18",
+      "demo_21",
+      "demo_23",
+      "demo_24",
+      "demo_25",
+      "demo_26",
+      "demo_27",
+      "demo_29",
+      "demo_32",
+      "demo_33",
+      "demo_34",
+      "demo_37",
+      "demo_38",
+      "demo_39",
+      "demo_41",
+      "demo_42",
+      "demo_43",
+      "demo_46",
+      "demo_47",
+      "demo_49"
+    ],
+    "both_fail": [
+      "demo_0",
+      "demo_1",
+      "demo_22",
+      "demo_45",
+      "demo_48"
+    ]
+  }
+}

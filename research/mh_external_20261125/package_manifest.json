@@ -1,0 +1,70 @@
+{
+  "package": "mh_external_compatibility_probe",
+  "created_from": "/local/user\\Desktop\\\uc608\uc6d0\\\uc0b0\uc5c5\uccb4 \uc790\uc8fc\ud504\\experiments\\temporal_aug_pilot\\mh_external_20261125",
+  "files": {
+    "README.md": {
+      "bytes": 5734,
+      "sha256": "f726c770a1ea6e05971bed6a3374f0d5b82b48eee40ac810a0b9d25da32dbc36"
+    },
+    "check_mh_cpu.py": {
+      "bytes": 5698,
+      "sha256": "51123b32618de99b0c33af7fb981903f12327120a8e2674c64b28b1dec517f85"
+    },
+    "common_validation_provenance.json": {
+      "bytes": 311,
+      "sha256": "f1c2df13c3e5c665e6f22f0683bd6758b559c5aa52530ebb1744aec1855aafc6"
+    },
+    "common_validation_runtime.json": {
+      "bytes": 645,
+      "sha256": "31c1ad6e2ee85ad63496886aefd7ad1f171b780e9c298e99139e315851968c6f"
+    },
+    "dataset_spec.json": {
+      "bytes": 3921,
+      "sha256": "55e8231447228e7727d5fd0f4e4bf6ca3c974e5eb32294ef57df5a2447882fb0"
+    },
+    "evaluate_mh_main.py": {
+      "bytes": 29678,
+      "sha256": "2044f66e85e8fdb3400321f480743a0dbd37138422bc28a0aa1bf7bfed7c0494"
+    },
+    "expected_environment_metadata.json": {
+      "bytes": 1613,
+      "sha256": "020aadd2a92776844deace9bb90e02e38d6502205de6d4b860977ca0b62dd361"
+    },
+    "model_registry.json": {
+      "bytes": 179041,
+      "sha256": "a6c311277f43f25fbf952fd6602267e8417472a27b12cacdd0244637f57fa51a"
+    },
+    "prepare_and_probe_mh.py": {
+      "bytes": 20133,
+      "sha256": "c05c68d4c4f7d931db727f53fdfba5890ecfff4101a747e2e8f7df2e2771b99c"
+    },
+    "run_mh_external.sh": {
+      "bytes": 391,
+      "sha256": "28194ae1b37590137524416cfb85a7dbc073e4512e37043288bd674a61915d41"
+    },
+    "run_mh_main.sh": {
+      "bytes": 814,
+      "sha256": "1738d9bc99561919d54c08a7c9ed56c61f505f5b91c9bac438c515967a4a1351"
+    },
+    "smoke_mh_main.py": {
+      "bytes": 7580,
+      "sha256": "ee27fa7bfb5a53a3574b5ebc8c74d8dbd4e0f9cf4db0b58979b6f15412d10179"
+    },
+    "sensitivity_helpers.py": {
+      "bytes": 21047,
+      "sha256": "85a806ed058ca2a4f9629558a6d0b1441c82b0e2d8cf53960ae67a156035259a"
+    },
+    "shared_validation.py": {
+      "bytes": 23193,
+      "sha256": "819d59de2e17e466a11d4a99a3e547e8742f3937a1d6a0349299729b648d297d"
+    },
+    "source/lift_mh_raw_v15.hdf5": {
+      "bytes": 42784716,
+      "sha256": "4cdea7fdf9db579cdeb1f9b027733e1f1bf96b85d1106ad1ebfa251c7f27b071"
+    },
+    "verify_package.py": {
+      "bytes": 433,
+      "sha256": "99e5fa5152894e32ec092e4ba3b517c8d6c333743ca7472562d04b32f89c2219"
+    }
+  }
+}

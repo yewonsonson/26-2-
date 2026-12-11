@@ -1,0 +1,35 @@
+{
+  "default_models": ["baseline50", "fixed50", "random50"],
+  "models": {
+    "baseline50": {
+      "path": "outputs/baseline_pilot/lift_baseline_20261102_165306/20261102165404/models/model_epoch_50.pth",
+      "role": "primary",
+      "condition": "no_augmentation",
+      "epoch": 50
+    },
+    "fixed50": {
+      "path": "outputs/brightness_pilot/lift_brightness_fixed_brightness_aug_20261102_194131/20261102194257/models/model_epoch_50.pth",
+      "role": "primary",
+      "condition": "fixed_brightness",
+      "epoch": 50
+    },
+    "random50": {
+      "path": "outputs/brightness_pilot/lift_brightness_random_brightness_aug_20261102_194131/20261102194732/models/model_epoch_50.pth",
+      "role": "primary",
+      "condition": "random_transition",
+      "epoch": 50
+    },
+    "fixed40": {
+      "path": "outputs/brightness_pilot/lift_brightness_fixed_brightness_aug_20261102_194131/20261102194257/models/model_epoch_40.pth",
+      "role": "diagnostic_only",
+      "condition": "fixed_brightness",
+      "epoch": 40
+    },
+    "random40": {
+      "path": "outputs/brightness_pilot/lift_brightness_random_brightness_aug_20261102_194131/20261102194732/models/model_epoch_40.pth",
+      "role": "diagnostic_only",
+      "condition": "random_transition",
+      "epoch": 40
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "status": "downloaded_records_verified",
+  "experiment": "brightness_variance_20261118_003541_15831",
+  "source_archive_sha256": "8397b3f8a7eb36d3ef772ce8028e6df47bf82307d3be5a28028a5417d3cf2a0f",
+  "manifest_sha256": "d419c7655fb11ff6f56181e4617d1d74a4049299c385d6af218428ae6b86990b",
+  "configuration_comparison": "All six new main configurations match archived controls except names/data/output paths",
+  "train_demos": 540,
+  "valid_demos": 20,
+  "training_coefficient_count": 25920,
+  "empirical_coefficients": {
+    "sigma005": {
+      "pre_truncation_sigma": 0.05,
+      "mean": 0.8999031969817516,
+      "std": 0.044004347351584,
+      "variance": 0.0019363825858388576,
+      "min": 0.8000257611274719,
+      "max": 0.999943733215332,
+      "count": 25920,
+      "mean_abs_step": 0.05033140929079694
+    },
+    "sigma002": {
+      "pre_truncation_sigma": 0.02,
+      "mean": 0.8999519408370058,
+      "std": 0.019978536724394095,
+      "variance": 0.0003991419296479635,
+      "min": 0.81965571641922,
+      "max": 0.9766045212745667,
+      "count": 25920,
+      "mean_abs_step": 0.022550255339666085
+    },
+    "sigma010": {
+      "pre_truncation_sigma": 0.1,
+      "mean": 0.8998920952510319,
+      "std": 0.05400456300737715,
+      "variance": 0.0029164928256177687,
+      "min": 0.800008237361908,
+      "max": 0.9999819993972778,
+      "count": 25920,
+      "mean_abs_step": 0.06226782807926196
+    }
+  },
+  "smoke": {
+    "sigma002": {
+      "loss": 0.20638894736766816,
+      "mean_gradient_norm": 0.030828245959724842,
+      "elapsed_seconds": 10.330848,
+      "checkpoint": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/smoke_training/brightness_variance_20261118_003541_15831_sigma002_SMOKE/20261118003642/models/model_epoch_1.pth",
+      "checkpoint_sha256": "08ac8dfa2df43d28e5f3e34c77fdca1059bb65397faa8d24e52ae94c5115d0ba",
+      "python": "/path/to/research-project/.venv/bin/python",
+      "gpu": "NVIDIA GB10",
+      "torch": "2.9.1+cu130",
+      "cuda": "13.0"
+    },
+    "sigma010": {
+      "loss": 0.2065060779452324,
+      "mean_gradient_norm": 0.03027388265301271,
+      "elapsed_seconds": 10.486843,
+      "checkpoint": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/smoke_training/brightness_variance_20261118_003541_15831_sigma010_SMOKE/20261118003653/models/model_epoch_1.pth",
+      "checkpoint_sha256": "f33ead9b25f7dcb86086475ccff96c9edccd8ee37e48322c9b010f23e0a6b1b5",
+      "python": "/path/to/research-project/.venv/bin/python",
+      "gpu": "NVIDIA GB10",
+      "torch": "2.9.1+cu130",
+      "cuda": "13.0"
+    }
+  },
+  "warnings": {
+    "sigma002": {
+      "gb10_capability_warning": true,
+      "private_macro_warning": true
+    },
+    "sigma010": {
+      "gb10_capability_warning": true,
+      "private_macro_warning": true
+    }
+  },
+  "decision": "Ready for six new main training runs; no performance conclusion",
+  "evidence_limit": "HDF5 and checkpoints are not in this archive. Pixel/label/split/hash audit and deserialization are server-reported; archive/log/config hashes and parent record consistency verified locally.",
+  "not_checked": [
+    "policy action inference",
+    "simulation rollouts",
+    "success rate",
+    "main 5000-update training"
+  ]
+}

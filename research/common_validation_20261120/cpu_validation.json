@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "scope": "Synthetic CPU fixtures only; outputs are not research measurements",
+  "cuda_tested": false,
+  "actual_policy_API_tested": false,
+  "server_executed": false,
+  "research_performance_produced": false,
+  "checks": [
+    "1026-frame exact coverage",
+    "last-chunk padding excluded",
+    "frame/action-weighted MSE",
+    "21 unique policy identities",
+    "strict configuration agreement",
+    "smoke gating",
+    "failed-record no-overwrite",
+    "prediction artifact checksums and MSE reconstruction",
+    "ZIP collection"
+  ],
+  "generated_utc": "2026-11-20T11:50:27.749230+00:00",
+  "precision_fix_cpu_checks": "passed; diagnostic arrays rechecked, protocol-only revision, no-main guard and precision configuration tested",
+  "all_21_actual_cuda_checked": false
+}

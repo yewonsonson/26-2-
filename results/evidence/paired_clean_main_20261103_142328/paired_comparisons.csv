@@ -1,0 +1,11 @@
+﻿left,right,both_success,left_only_success,right_only_success,both_failure,right_minus_left_success_rate
+baseline50,fixed50,36,7,3,4,-0.08
+baseline50,random50,32,11,2,5,-0.18
+baseline50,fixed40,34,9,4,3,-0.1
+baseline50,random40,38,5,7,0,0.04
+fixed50,random50,32,7,2,9,-0.1
+fixed50,fixed40,32,7,6,5,-0.02
+fixed50,random40,36,3,9,2,0.12
+random50,fixed40,29,5,9,7,0.08
+random50,random40,32,2,13,3,0.22
+fixed40,random40,36,2,9,3,0.14

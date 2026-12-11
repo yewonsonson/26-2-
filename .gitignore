@@ -1,0 +1,33 @@
+# Python and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.analysis_dependencies/
+.pytest_cache/
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Large research assets and local outputs
+/data/
+/outputs/
+/repos/
+/tmp/
+*.hdf5
+*.h5
+*.pth
+*.pt
+*.ckpt
+*.npz
+*.zip
+*.mp4
+*.avi
+*.log
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

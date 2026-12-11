@@ -1,0 +1,81 @@
+{
+  "timestamp_utc": "2026-10-30T03:37:58.174659+00:00",
+  "operating_system": "Linux",
+  "machine_architecture": "aarch64",
+  "python_version": "3.12.3",
+  "python_executable": "/path/to/research-project/.venv/bin/python",
+  "environment_prefix": "/path/to/research-project/.venv",
+  "base_python_prefix": "/usr",
+  "packages_in_this_python_only": {
+    "torch": {
+      "version": "2.9.1+cu130",
+      "module_found": true
+    },
+    "torchvision": {
+      "version": "0.24.1",
+      "module_found": true
+    },
+    "numpy": {
+      "version": "1.26.4",
+      "module_found": true
+    },
+    "h5py": {
+      "version": "3.16.0",
+      "module_found": true
+    },
+    "mujoco": {
+      "version": "3.3.7",
+      "module_found": true
+    },
+    "robosuite": {
+      "version": "1.5.1",
+      "module_found": true
+    },
+    "robomimic": {
+      "version": "0.5.0",
+      "module_found": true
+    },
+    "imageio": {
+      "version": "2.38.1",
+      "module_found": true
+    }
+  },
+  "cuda_smoke": {
+    "torch_version": "2.9.1+cu130",
+    "torch_cuda_build": "13.0",
+    "cuda_available": true,
+    "device_name": "NVIDIA GB10",
+    "device_capability": [
+      12,
+      1
+    ],
+    "status": "passed",
+    "finite_loss": true,
+    "finite_gradient": true,
+    "test": "128x128 float32 CUDA matmul and backward only"
+  },
+  "vision_smoke": {
+    "status": "passed",
+    "torchvision_version": "0.24.1",
+    "input_shape": [
+      2,
+      3,
+      84,
+      84
+    ],
+    "finite_loss_and_gradients": true,
+    "test": "random-weight ResNet18 CUDA forward/backward; no weights downloaded"
+  },
+  "not_checked": [
+    "other virtual environments or containers",
+    "headless rendering",
+    "Lift dataset",
+    "BC-RNN training",
+    "policy success"
+  ],
+  "gpu_driver_query": {
+    "returncode": 0,
+    "stdout": "name, driver_version, memory.total [MiB]\nNVIDIA GB10, 580.159.03, [N/A]",
+    "stderr": ""
+  }
+}

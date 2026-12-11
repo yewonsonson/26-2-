@@ -1,0 +1,24 @@
+{
+  "status": "synthetic_cpu_checks_passed",
+  "evaluator_sha256": "85a806ed058ca2a4f9629558a6d0b1441c82b0e2d8cf53960ae67a156035259a",
+  "check_script_sha256": "c93e87203ac61f63b53c174c24e9d4f49a9ddc8c7b3846f56dc88aa36d4e3e88",
+  "checked": [
+    "modified RGB reaches predictor",
+    "native identity",
+    "unchanged labels and proprioception",
+    "padding exclusion",
+    "phase/sign/drift metrics",
+    "strict native reference agreement",
+    "changed factor/model rejection",
+    "verified resume without inference",
+    "incomplete/extra collection rejection",
+    "complete 60-record summary and ZIP"
+  ],
+  "not_tested": [
+    "actual CUDA",
+    "actual checkpoints",
+    "server files",
+    "robomimic inference",
+    "research performance"
+  ]
+}

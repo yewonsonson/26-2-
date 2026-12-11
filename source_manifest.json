@@ -1,0 +1,1362 @@
+{
+  "date": "2026-12-11",
+  "description": "Research source and evidence export provenance",
+  "notes": [
+    "Research logic and numerical results retained; personal/server paths normalized in the public copy.",
+    "Source and exported SHA256 values are separate; historical run hashes identify original private artifacts.",
+    "Generated documentation, tables, and helper scripts are tracked in repository_manifest.json."
+  ],
+  "files": [
+    {
+      "path": "research/activate_project.sh",
+      "source": "experiments/temporal_aug_pilot/activate_project.sh",
+      "source_sha256": "0c7c48414ad2c656e29a4dbdab9cb25a4df6932d6ef07419748e5b496abed7e0",
+      "exported_sha256": "5746284bf03f0e249ffdb746fab87aa654609425939800f4e60724c6657042c1",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/analyze_baseline_log.py",
+      "source": "experiments/temporal_aug_pilot/analyze_baseline_log.py",
+      "source_sha256": "afe5581dcded4204911b2524b138cde003d2a97823e380e8a64369c4274da657",
+      "exported_sha256": "afe5581dcded4204911b2524b138cde003d2a97823e380e8a64369c4274da657",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/analyze_brightness_order_evaluation.py",
+      "source": "experiments/temporal_aug_pilot/analyze_brightness_order_evaluation.py",
+      "source_sha256": "0bef3d671940665831ab06c7b5934fae72e48ee146a81e9023806c64c7c6e866",
+      "exported_sha256": "0bef3d671940665831ab06c7b5934fae72e48ee146a81e9023806c64c7c6e866",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/analyze_brightness_order_training.py",
+      "source": "experiments/temporal_aug_pilot/analyze_brightness_order_training.py",
+      "source_sha256": "45fc2b3e42c636bed75eb3085da00a83f4b37d7747b969d73087ebd46631b386",
+      "exported_sha256": "45fc2b3e42c636bed75eb3085da00a83f4b37d7747b969d73087ebd46631b386",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/analyze_brightness_repeats.py",
+      "source": "experiments/temporal_aug_pilot/analyze_brightness_repeats.py",
+      "source_sha256": "ec4da0116d3ef9a5f81dbb53058f797060f54b823a57ddc69904734d2a6af30c",
+      "exported_sha256": "ec4da0116d3ef9a5f81dbb53058f797060f54b823a57ddc69904734d2a6af30c",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/analyze_brightness_sensitivity.py",
+      "source": "experiments/temporal_aug_pilot/analyze_brightness_sensitivity.py",
+      "source_sha256": "4234759761f2d8b0ebb8293b846a8ff7ba6e52f821d4a94a41ae3067700d90eb",
+      "exported_sha256": "4234759761f2d8b0ebb8293b846a8ff7ba6e52f821d4a94a41ae3067700d90eb",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/analyze_brightness_variance_evaluation.py",
+      "source": "experiments/temporal_aug_pilot/analyze_brightness_variance_evaluation.py",
+      "source_sha256": "d796980c77390404a2821c6227361fd4a474dd4e970447e625e2c6176b0fbf3c",
+      "exported_sha256": "d796980c77390404a2821c6227361fd4a474dd4e970447e625e2c6176b0fbf3c",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/analyze_brightness_variance_smoke.py",
+      "source": "experiments/temporal_aug_pilot/analyze_brightness_variance_smoke.py",
+      "source_sha256": "ea9261f2de667cf0b7b098c31db8f41f4c9a2d0f2cf0c151b5a608e9d3be2943",
+      "exported_sha256": "ea9261f2de667cf0b7b098c31db8f41f4c9a2d0f2cf0c151b5a608e9d3be2943",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/analyze_brightness_variance_training.py",
+      "source": "experiments/temporal_aug_pilot/analyze_brightness_variance_training.py",
+      "source_sha256": "41e5d5771dcf370930e2e4e76ab4d1e2a8cd791e51870bd48978e55dd70b80eb",
+      "exported_sha256": "41e5d5771dcf370930e2e4e76ab4d1e2a8cd791e51870bd48978e55dd70b80eb",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/analyze_common_validation.py",
+      "source": "experiments/temporal_aug_pilot/analyze_common_validation.py",
+      "source_sha256": "9d4509169ff36afbd7d62fd8330e53d21da456be1b3189dedff4a29532171bca",
+      "exported_sha256": "9d4509169ff36afbd7d62fd8330e53d21da456be1b3189dedff4a29532171bca",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/analyze_external_lighting_probe.py",
+      "source": "experiments/temporal_aug_pilot/analyze_external_lighting_probe.py",
+      "source_sha256": "d22da694229433a2854012810f2c263f99ec25d22df39bfd3257de7b23834557",
+      "exported_sha256": "d22da694229433a2854012810f2c263f99ec25d22df39bfd3257de7b23834557",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/analyze_final_lighting.py",
+      "source": "experiments/temporal_aug_pilot/analyze_final_lighting.py",
+      "source_sha256": "d92b3d4d013c01caf7ebc9084139d09240ffc85855a0fb61a16dd2573ec27afc",
+      "exported_sha256": "d92b3d4d013c01caf7ebc9084139d09240ffc85855a0fb61a16dd2573ec27afc",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/analyze_gripper_errors.py",
+      "source": "experiments/temporal_aug_pilot/analyze_gripper_errors.py",
+      "source_sha256": "d92e2d7d01fde0f3206d2b099b2c441d704b5388ca4fdbc8894bad523f1ed3f6",
+      "exported_sha256": "d92e2d7d01fde0f3206d2b099b2c441d704b5388ca4fdbc8894bad523f1ed3f6",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/analyze_matched_noaug_training.py",
+      "source": "experiments/temporal_aug_pilot/analyze_matched_noaug_training.py",
+      "source_sha256": "77039c70a540c7614e9efb064ee9f69a542c846cba7b9b4a861c3dc3cb6772f6",
+      "exported_sha256": "77039c70a540c7614e9efb064ee9f69a542c846cba7b9b4a861c3dc3cb6772f6",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/analyze_mh_external_main.py",
+      "source": "experiments/temporal_aug_pilot/analyze_mh_external_main.py",
+      "source_sha256": "71a5c3bec5fe2eac6a1ff536e54182cc51e24e37819db511c12736861eb764f7",
+      "exported_sha256": "71a5c3bec5fe2eac6a1ff536e54182cc51e24e37819db511c12736861eb764f7",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/analyze_mixed_direction_evaluation.py",
+      "source": "experiments/temporal_aug_pilot/analyze_mixed_direction_evaluation.py",
+      "source_sha256": "216b8d52434f22bfd8d88b71bead0debe905f2d066dd6553d6408977709ace43",
+      "exported_sha256": "216b8d52434f22bfd8d88b71bead0debe905f2d066dd6553d6408977709ace43",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/analyze_mixed_direction_training.py",
+      "source": "experiments/temporal_aug_pilot/analyze_mixed_direction_training.py",
+      "source_sha256": "5e5ac0512a4d77e3e1f92b218e0e9783845f8dfec6a3538faebf5c1229d68d33",
+      "exported_sha256": "5e5ac0512a4d77e3e1f92b218e0e9783845f8dfec6a3538faebf5c1229d68d33",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/analyze_order_diagnostic12.py",
+      "source": "experiments/temporal_aug_pilot/analyze_order_diagnostic12.py",
+      "source_sha256": "d3e2caf07681e3c712005db42e700df1aadf38f48426a9d7ee5efe5533b9343c",
+      "exported_sha256": "d3e2caf07681e3c712005db42e700df1aadf38f48426a9d7ee5efe5533b9343c",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/analyze_paired_evaluation.py",
+      "source": "experiments/temporal_aug_pilot/analyze_paired_evaluation.py",
+      "source_sha256": "ea989100815e5d5471a55844d6fdfed16cb3ccc3ed3011ed4333dadc290ce94c",
+      "exported_sha256": "ea989100815e5d5471a55844d6fdfed16cb3ccc3ed3011ed4333dadc290ce94c",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/audit_external_lift_data.py",
+      "source": "experiments/temporal_aug_pilot/audit_external_lift_data.py",
+      "source_sha256": "1fb26c4027ff53fdd5b5f221109f06b858c15d03a1a7ebafcd670895dbffa795",
+      "exported_sha256": "1fb26c4027ff53fdd5b5f221109f06b858c15d03a1a7ebafcd670895dbffa795",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/brightness_order_evaluation_reference.json",
+      "source": "experiments/temporal_aug_pilot/brightness_order_evaluation_reference.json",
+      "source_sha256": "374c3b101c44212047f83dc966257a79d46bb188fe853ae93c0c23e6448a8f2a",
+      "exported_sha256": "50857c22f75be06991445e4b190ddf9fcfc4d004956308ed4923e3bf293b1732",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/brightness_variance_pilot.py",
+      "source": "experiments/temporal_aug_pilot/brightness_variance_pilot.py",
+      "source_sha256": "d3792e1003a1a0c58022e0308a87ff6b16ea698bf41dce2dc41a910ea1dffde8",
+      "exported_sha256": "d3792e1003a1a0c58022e0308a87ff6b16ea698bf41dce2dc41a910ea1dffde8",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/build_brightness_datasets.py",
+      "source": "experiments/temporal_aug_pilot/build_brightness_datasets.py",
+      "source_sha256": "ad7586c48d5cf8bea35f99ba6bf909d3f90833281db42d0a50ba2a8358c713cd",
+      "exported_sha256": "ad7586c48d5cf8bea35f99ba6bf909d3f90833281db42d0a50ba2a8358c713cd",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/build_brightness_order_datasets.py",
+      "source": "experiments/temporal_aug_pilot/build_brightness_order_datasets.py",
+      "source_sha256": "e435b7024fac675a67711ca22db4e84d70294c78102824e1a20c975eb064e8bc",
+      "exported_sha256": "e435b7024fac675a67711ca22db4e84d70294c78102824e1a20c975eb064e8bc",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/build_final_lighting_package.py",
+      "source": "experiments/temporal_aug_pilot/build_final_lighting_package.py",
+      "source_sha256": "574b79eeccbe894382e442e00fceab47bfb758825f09a57016d25fadf37b348f",
+      "exported_sha256": "574b79eeccbe894382e442e00fceab47bfb758825f09a57016d25fadf37b348f",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/build_mh_external_upload.py",
+      "source": "experiments/temporal_aug_pilot/build_mh_external_upload.py",
+      "source_sha256": "52faf24a36902f5d51f3287a3068622f8e76bd34063e609861c049d9527bffe3",
+      "exported_sha256": "52faf24a36902f5d51f3287a3068622f8e76bd34063e609861c049d9527bffe3",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/build_mixed_direction_dataset.py",
+      "source": "experiments/temporal_aug_pilot/build_mixed_direction_dataset.py",
+      "source_sha256": "d7fd76d41e8b7671f09e8ba27220761dcdf64525c3f9767b04d8a72f715f61b1",
+      "exported_sha256": "d7fd76d41e8b7671f09e8ba27220761dcdf64525c3f9767b04d8a72f715f61b1",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/build_sensitivity_package.py",
+      "source": "experiments/temporal_aug_pilot/build_sensitivity_package.py",
+      "source_sha256": "2e528057cb32d980b01f2d947a5a7e25bf6e89da6a2d483cee65d2ca3804de78",
+      "exported_sha256": "2e528057cb32d980b01f2d947a5a7e25bf6e89da6a2d483cee65d2ca3804de78",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/check_brightness_builder.py",
+      "source": "experiments/temporal_aug_pilot/check_brightness_builder.py",
+      "source_sha256": "afd3dc337aa19d6dbe57a20ba623c0fe036e00218ec9275b3c2922757c6c3cc3",
+      "exported_sha256": "afd3dc337aa19d6dbe57a20ba623c0fe036e00218ec9275b3c2922757c6c3cc3",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/check_brightness_order_builder.py",
+      "source": "experiments/temporal_aug_pilot/check_brightness_order_builder.py",
+      "source_sha256": "d2f147d1ee63e9efacd7ee3644bf53e98acc6dc3b0e5a1b3ce865da7c70cec2b",
+      "exported_sha256": "d2f147d1ee63e9efacd7ee3644bf53e98acc6dc3b0e5a1b3ce865da7c70cec2b",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/check_brightness_order_evaluator.py",
+      "source": "experiments/temporal_aug_pilot/check_brightness_order_evaluator.py",
+      "source_sha256": "2028a634ef135cffc88a1f5ff0e21819d5a77c8811fc2e695d93eb8104ea92df",
+      "exported_sha256": "2028a634ef135cffc88a1f5ff0e21819d5a77c8811fc2e695d93eb8104ea92df",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/check_brightness_repeats.py",
+      "source": "experiments/temporal_aug_pilot/check_brightness_repeats.py",
+      "source_sha256": "8f8230eaf1fc259ce70857e6638a0ee30866d4f811cf538c9c22cfb2afe8c840",
+      "exported_sha256": "8f8230eaf1fc259ce70857e6638a0ee30866d4f811cf538c9c22cfb2afe8c840",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/check_brightness_variance_evaluation.py",
+      "source": "experiments/temporal_aug_pilot/check_brightness_variance_evaluation.py",
+      "source_sha256": "373266b810b59328c09e68d083645f515f141c4580c439d07f3402ce3066ceef",
+      "exported_sha256": "373266b810b59328c09e68d083645f515f141c4580c439d07f3402ce3066ceef",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/check_brightness_variance_main.py",
+      "source": "experiments/temporal_aug_pilot/check_brightness_variance_main.py",
+      "source_sha256": "84024f25b8c4d100c987747041126b5fd31109e5a0de2329dc9a31e8432cb56d",
+      "exported_sha256": "84024f25b8c4d100c987747041126b5fd31109e5a0de2329dc9a31e8432cb56d",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/check_brightness_variance_pilot.py",
+      "source": "experiments/temporal_aug_pilot/check_brightness_variance_pilot.py",
+      "source_sha256": "5a5ffddaf6870dd63efdfb43657fec97fb192029af83efb63899555fdefc01e2",
+      "exported_sha256": "5a5ffddaf6870dd63efdfb43657fec97fb192029af83efb63899555fdefc01e2",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/check_dark_evaluator.py",
+      "source": "experiments/temporal_aug_pilot/check_dark_evaluator.py",
+      "source_sha256": "09a1ef73e9de8fd5d23763c67024c40e4f78e7bea5fef375006438a228ad7a78",
+      "exported_sha256": "09a1ef73e9de8fd5d23763c67024c40e4f78e7bea5fef375006438a228ad7a78",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/check_lift_render.py",
+      "source": "experiments/temporal_aug_pilot/check_lift_render.py",
+      "source_sha256": "a18c246285b425f7b310b5c83c9abeedfc6f5601d2405b971d6b710dd6633484",
+      "exported_sha256": "a18c246285b425f7b310b5c83c9abeedfc6f5601d2405b971d6b710dd6633484",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/check_order_followup.py",
+      "source": "experiments/temporal_aug_pilot/check_order_followup.py",
+      "source_sha256": "53a10cd2eb36395b270b2e494825cfa2e323dd7f34673896152a2b3ce4bce90c",
+      "exported_sha256": "53a10cd2eb36395b270b2e494825cfa2e323dd7f34673896152a2b3ce4bce90c",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/check_paired_evaluator.py",
+      "source": "experiments/temporal_aug_pilot/check_paired_evaluator.py",
+      "source_sha256": "d5fa560057f321fb98c56438797c5c36502e1a12ba4b2b6110f87839eae02699",
+      "exported_sha256": "d5fa560057f321fb98c56438797c5c36502e1a12ba4b2b6110f87839eae02699",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/check_runtime.py",
+      "source": "experiments/temporal_aug_pilot/check_runtime.py",
+      "source_sha256": "8842d66e0bb5dd9e45fc5cfa8c9c0fe3c9d82213e28aadb82ed5fc2b6df46d93",
+      "exported_sha256": "8842d66e0bb5dd9e45fc5cfa8c9c0fe3c9d82213e28aadb82ed5fc2b6df46d93",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/collect_brightness_order_results.py",
+      "source": "experiments/temporal_aug_pilot/collect_brightness_order_results.py",
+      "source_sha256": "d3778c8bd80a8ca26b15550b9a56b26ed26e20133b5159cee0eb1dafa8340a81",
+      "exported_sha256": "d3778c8bd80a8ca26b15550b9a56b26ed26e20133b5159cee0eb1dafa8340a81",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/collect_mixed_direction_results.py",
+      "source": "experiments/temporal_aug_pilot/collect_mixed_direction_results.py",
+      "source_sha256": "9a8ea58e7c9f16a63e04ef6792ecd417cbf08e440aca947ea710c63d55ba541f",
+      "exported_sha256": "9a8ea58e7c9f16a63e04ef6792ecd417cbf08e440aca947ea710c63d55ba541f",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/compare_brightness_training_logs.py",
+      "source": "experiments/temporal_aug_pilot/compare_brightness_training_logs.py",
+      "source_sha256": "5f2bfb232d24a54f3b5dd4a5a3b5d8263d2e9095bae8aa265a5a7b72dd6ffdb2",
+      "exported_sha256": "d1610be71bd880456b3be5726a6ac30fd632b77f9c940b316c98d08e42153a77",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/diagnose_brightness_history.py",
+      "source": "experiments/temporal_aug_pilot/diagnose_brightness_history.py",
+      "source_sha256": "12d8c016893f7fe503087e93eaab1e1a1562c0011c90427480a67c97e9cb3a6b",
+      "exported_sha256": "12d8c016893f7fe503087e93eaab1e1a1562c0011c90427480a67c97e9cb3a6b",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/diagnose_common_mse_smoke.py",
+      "source": "experiments/temporal_aug_pilot/diagnose_common_mse_smoke.py",
+      "source_sha256": "eff1b68a3fd18a0f1d5cbdd88aa5bb41565088b6fb220a539db8f5bdfb174d73",
+      "exported_sha256": "eff1b68a3fd18a0f1d5cbdd88aa5bb41565088b6fb220a539db8f5bdfb174d73",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/diagnose_order_failures.py",
+      "source": "experiments/temporal_aug_pilot/diagnose_order_failures.py",
+      "source_sha256": "644dfd29e7656b3a491690da040e9baa6d8427b12566eb79cfac801f8034a353",
+      "exported_sha256": "644dfd29e7656b3a491690da040e9baa6d8427b12566eb79cfac801f8034a353",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/evaluate_brightness_order.py",
+      "source": "experiments/temporal_aug_pilot/evaluate_brightness_order.py",
+      "source_sha256": "1f02feee0e83013b7ada17e78ed2cf939883d31cc80015a1d0e3db6b8bc1b2b6",
+      "exported_sha256": "1f02feee0e83013b7ada17e78ed2cf939883d31cc80015a1d0e3db6b8bc1b2b6",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/evaluate_brightness_repeats.py",
+      "source": "experiments/temporal_aug_pilot/evaluate_brightness_repeats.py",
+      "source_sha256": "3ad166996627c27adccb62447246875091f8b698d50a5cde930a652c1fc59411",
+      "exported_sha256": "3ad166996627c27adccb62447246875091f8b698d50a5cde930a652c1fc59411",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/evaluate_brightness_variance.py",
+      "source": "experiments/temporal_aug_pilot/evaluate_brightness_variance.py",
+      "source_sha256": "0fc8f5883149030549f9521c9d9ff58a437ff72d93caa4126b6a971e3db4de40",
+      "exported_sha256": "0fc8f5883149030549f9521c9d9ff58a437ff72d93caa4126b6a971e3db4de40",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/evaluate_dark_policies.py",
+      "source": "experiments/temporal_aug_pilot/evaluate_dark_policies.py",
+      "source_sha256": "161e9b03c90e6557c8c301ce78a7850a4cd862859c8b763fcfb5828e90aaf150",
+      "exported_sha256": "161e9b03c90e6557c8c301ce78a7850a4cd862859c8b763fcfb5828e90aaf150",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/evaluate_mixed_direction.py",
+      "source": "experiments/temporal_aug_pilot/evaluate_mixed_direction.py",
+      "source_sha256": "a7cb8a531198f6a52c2158ce3e85b967b3f2c7a41639bc4d587e7e5589219a30",
+      "exported_sha256": "a7cb8a531198f6a52c2158ce3e85b967b3f2c7a41639bc4d587e7e5589219a30",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/evaluate_paired_checkpoints.py",
+      "source": "experiments/temporal_aug_pilot/evaluate_paired_checkpoints.py",
+      "source_sha256": "1ff13a84c1aa0f2b77e0966d9643b078dba4dbb0a165e1a5b9968db45d482a17",
+      "exported_sha256": "1ff13a84c1aa0f2b77e0966d9643b078dba4dbb0a165e1a5b9968db45d482a17",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "archive/legacy/legacy_variance_main_before_config_fix.py",
+      "source": "experiments/temporal_aug_pilot/legacy_variance_main_before_config_fix.py",
+      "source_sha256": "005b2255f975c7abc13cd57ca1f7f124507c3a53c0df78390a26cd8648adcd9b",
+      "exported_sha256": "005b2255f975c7abc13cd57ca1f7f124507c3a53c0df78390a26cd8648adcd9b",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/make_dark_meeting_case_figure.py",
+      "source": "experiments/temporal_aug_pilot/make_dark_meeting_case_figure.py",
+      "source_sha256": "0f7f098effccdab0e2074b9f1d346502c3d725e3a38a4607a0e91d426b7d84c0",
+      "exported_sha256": "0f7f098effccdab0e2074b9f1d346502c3d725e3a38a4607a0e91d426b7d84c0",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/make_meeting_schedule_chart.py",
+      "source": "experiments/temporal_aug_pilot/make_meeting_schedule_chart.py",
+      "source_sha256": "48ea51069881a9ade6df733f637de95995dbe6516b27833d5982c45cd8abc54a",
+      "exported_sha256": "eab450ed87cbd6221911dfa8000a022bd67fe9f356611f392bc6684c47a8e9a1",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/order_baseline_template.json",
+      "source": "experiments/temporal_aug_pilot/order_baseline_template.json",
+      "source_sha256": "53f35ec65a14f350ca1ed008b304f3d1045161b7af2d13255cbfb1b232eb8b9a",
+      "exported_sha256": "6ec92a3287c9ee22147c7c166aab3eb6f3e362c1fef509d0428ea20758fa2804",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/paired_eval_models.json",
+      "source": "experiments/temporal_aug_pilot/paired_eval_models.json",
+      "source_sha256": "09df8fdf3df3c39337ef01e5899f26260e5c415e358c8fd9523daf0af893c40a",
+      "exported_sha256": "09df8fdf3df3c39337ef01e5899f26260e5c415e358c8fd9523daf0af893c40a",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/plot_variance_design.py",
+      "source": "experiments/temporal_aug_pilot/plot_variance_design.py",
+      "source_sha256": "5b4cc19094cae246b6bd9f916e965f09b04fffb78e75c38b16adc8a1bfb30e27",
+      "exported_sha256": "5b4cc19094cae246b6bd9f916e965f09b04fffb78e75c38b16adc8a1bfb30e27",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/prepare_baseline_pilot.py",
+      "source": "experiments/temporal_aug_pilot/prepare_baseline_pilot.py",
+      "source_sha256": "d4c76c5c29f570bc44ba339768e211cbd5b00943ece82fb4d7240197f0c7cf31",
+      "exported_sha256": "d4c76c5c29f570bc44ba339768e211cbd5b00943ece82fb4d7240197f0c7cf31",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/prepare_brightness_order.sh",
+      "source": "experiments/temporal_aug_pilot/prepare_brightness_order.sh",
+      "source_sha256": "2a999385253cb5cd216da6556096385d1ea5ce5d3957cd3434721c577e42f622",
+      "exported_sha256": "2d70293e9f6d1030ef3eed60c17e1abd559c7030722c5a20ec90a0f3074c6192",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/prepare_training_smoke.py",
+      "source": "experiments/temporal_aug_pilot/prepare_training_smoke.py",
+      "source_sha256": "881f9d07b717b77e65efacbf8b8650b923c925e3a0ce6c7dfd07120b4038a5a6",
+      "exported_sha256": "881f9d07b717b77e65efacbf8b8650b923c925e3a0ce6c7dfd07120b4038a5a6",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/repair_order_smoke_validation.py",
+      "source": "experiments/temporal_aug_pilot/repair_order_smoke_validation.py",
+      "source_sha256": "7a324cced436a4118a6797b4d67d0d3f3c8e2511491fcef74f7f1d382a34d179",
+      "exported_sha256": "7a324cced436a4118a6797b4d67d0d3f3c8e2511491fcef74f7f1d382a34d179",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/run_brightness_order_evaluation.sh",
+      "source": "experiments/temporal_aug_pilot/run_brightness_order_evaluation.sh",
+      "source_sha256": "1f9052d7bae4b9b786abe609c5ea090c792b86fec8b47b7cb9e08312f7385db0",
+      "exported_sha256": "438a73e4a8775491fcb016474e31be358714617668bb3cbfdb1f92f51f4f1cd9",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/run_brightness_order_training.py",
+      "source": "experiments/temporal_aug_pilot/run_brightness_order_training.py",
+      "source_sha256": "f8adea60deb2fa4749acda6beccb61d96678b587cc32a45b5a9565dd8a65df31",
+      "exported_sha256": "f8adea60deb2fa4749acda6beccb61d96678b587cc32a45b5a9565dd8a65df31",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/run_brightness_repeats.sh",
+      "source": "experiments/temporal_aug_pilot/run_brightness_repeats.sh",
+      "source_sha256": "c287d7863803a7f8ba192a7c94cb804d0617fbd610aa98f22522eeec38a187d6",
+      "exported_sha256": "4272bab4a5cb89c1b7fe1ad197f008377450c2f55e44688363522c2eb675f445",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/run_brightness_variance_evaluation.sh",
+      "source": "experiments/temporal_aug_pilot/run_brightness_variance_evaluation.sh",
+      "source_sha256": "f56ef9cdd5cc33ac135a8df2ef8a5535b4ef6f85e2f6793c43fbf33e5ad57901",
+      "exported_sha256": "0d45b25a9112f4af387a63a0a113d4f25a79df0c3d301c094102627e5060f9c7",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/run_brightness_variance_main.sh",
+      "source": "experiments/temporal_aug_pilot/run_brightness_variance_main.sh",
+      "source_sha256": "8c0807921a684d62b80f28bde381b5854faac18742ac4c761fc7d5db8e90e2e5",
+      "exported_sha256": "b7d35466b4845bccad7d43f4b6cf60845a40700dbdc4b637afced8259601a4f4",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/run_brightness_variance_pilot.sh",
+      "source": "experiments/temporal_aug_pilot/run_brightness_variance_pilot.sh",
+      "source_sha256": "eb80183777ac16ef087563bc9e78b1657e36a832ef06ea5bde5cf89cb4dc47a3",
+      "exported_sha256": "a42fe43a049d5836185101ed57b15d3863d3d39f6d858265276b816ec8a3dc67",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/run_brightness_variance_training.py",
+      "source": "experiments/temporal_aug_pilot/run_brightness_variance_training.py",
+      "source_sha256": "c93466b412fdf5c64d16eaf77c8eeb3f9751588eed3c1930b52a21b5fff3f2e9",
+      "exported_sha256": "c93466b412fdf5c64d16eaf77c8eeb3f9751588eed3c1930b52a21b5fff3f2e9",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/run_dark_evaluation.sh",
+      "source": "experiments/temporal_aug_pilot/run_dark_evaluation.sh",
+      "source_sha256": "2aae7605cb5e8f52bb07d8049ec13bec765f7884eac7d39e96798a307c329553",
+      "exported_sha256": "566d9a549fc9764e05add9e46ce36bd86703ba7299b6ea80bca18930488dbcd4",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/run_mixed_direction_evaluation.sh",
+      "source": "experiments/temporal_aug_pilot/run_mixed_direction_evaluation.sh",
+      "source_sha256": "09705489cd18b74674e8fb568a82484b34f11a4b1769d99ea35dd26fe4a43afe",
+      "exported_sha256": "dee2911eb3a85f993f7d7d840383484eddb2367189525657a115fd4f10213d08",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/run_mixed_direction_training.py",
+      "source": "experiments/temporal_aug_pilot/run_mixed_direction_training.py",
+      "source_sha256": "eb9b827834917117d2b2e23b9005834598b08d992d1fbcd83de88fb16ad5d19d",
+      "exported_sha256": "eb9b827834917117d2b2e23b9005834598b08d992d1fbcd83de88fb16ad5d19d",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/run_order_followup.sh",
+      "source": "experiments/temporal_aug_pilot/run_order_followup.sh",
+      "source_sha256": "563825c98f85cb16c200df6c580cdb586b1d47a886112fb2bccff85102076c25",
+      "exported_sha256": "82677c9347478a623d09b70e98067b871849ab54c54c1159eaddd35feaa56000",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/synthesize_rq1_rq2.py",
+      "source": "experiments/temporal_aug_pilot/synthesize_rq1_rq2.py",
+      "source_sha256": "0cf6cde6a75216563ef9f61be734056128de0e4cfdbd1cdb5cc8a744ffee6ef5",
+      "exported_sha256": "0cf6cde6a75216563ef9f61be734056128de0e4cfdbd1cdb5cc8a744ffee6ef5",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/common_validation_20261120/check_common_validation_cpu.py",
+      "source": "experiments/temporal_aug_pilot/common_validation_20261120/check_common_validation_cpu.py",
+      "source_sha256": "b428abb10f2f30cf247f02c912293859176d6e125a5069d229ca974c4f0aeb1f",
+      "exported_sha256": "b428abb10f2f30cf247f02c912293859176d6e125a5069d229ca974c4f0aeb1f",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/common_validation_20261120/check_precision_fix_cpu.py",
+      "source": "experiments/temporal_aug_pilot/common_validation_20261120/check_precision_fix_cpu.py",
+      "source_sha256": "f8cd2ccb5dc17263deaf76875fc52b1f09d7d1bc7599449b47a6bef540d01e63",
+      "exported_sha256": "f8cd2ccb5dc17263deaf76875fc52b1f09d7d1bc7599449b47a6bef540d01e63",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/common_validation_20261120/cpu_validation.json",
+      "source": "experiments/temporal_aug_pilot/common_validation_20261120/cpu_validation.json",
+      "source_sha256": "dbaa2228619967d51ad287a0a7a72e252e254b3443f82728d33f08a5c546bb91",
+      "exported_sha256": "dbaa2228619967d51ad287a0a7a72e252e254b3443f82728d33f08a5c546bb91",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/common_validation_20261120/evaluate_common_validation.py",
+      "source": "experiments/temporal_aug_pilot/common_validation_20261120/evaluate_common_validation.py",
+      "source_sha256": "819d59de2e17e466a11d4a99a3e547e8742f3937a1d6a0349299729b648d297d",
+      "exported_sha256": "819d59de2e17e466a11d4a99a3e547e8742f3937a1d6a0349299729b648d297d",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/common_validation_20261120/model_registry.json",
+      "source": "experiments/temporal_aug_pilot/common_validation_20261120/model_registry.json",
+      "source_sha256": "a6c311277f43f25fbf952fd6602267e8417472a27b12cacdd0244637f57fa51a",
+      "exported_sha256": "52fd7435e7632f96e06975cd0e99f67c9ba2a2d6b6a43815e00aa6b3859f2643",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/common_validation_20261120/package_manifest.json",
+      "source": "experiments/temporal_aug_pilot/common_validation_20261120/package_manifest.json",
+      "source_sha256": "e73b54fc46442cdfa905a3ae0245cea75d4d49f2b2f6171bc1eb8907a0601323",
+      "exported_sha256": "e73b54fc46442cdfa905a3ae0245cea75d4d49f2b2f6171bc1eb8907a0601323",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/common_validation_20261120/README.md",
+      "source": "experiments/temporal_aug_pilot/common_validation_20261120/README.md",
+      "source_sha256": "00785b35311cbe0fbc72f3a96f8f94d3a2d96f1baf74c6286dce865d39f618b7",
+      "exported_sha256": "330e51ce85b6d8d859d839103738114ce946467c55366ba5cca25c47bc753cc1",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/common_validation_20261120/repair_precision_plan.py",
+      "source": "experiments/temporal_aug_pilot/common_validation_20261120/repair_precision_plan.py",
+      "source_sha256": "d18988a964d7d4773efef384a12190e7d5737c84a843ed563efba74fe3aa0a11",
+      "exported_sha256": "d18988a964d7d4773efef384a12190e7d5737c84a843ed563efba74fe3aa0a11",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/common_validation_20261120/run_common_validation.sh",
+      "source": "experiments/temporal_aug_pilot/common_validation_20261120/run_common_validation.sh",
+      "source_sha256": "be66318f0583f374ed566781edb88e9edff94048655d855d3d49179b1a67a1c5",
+      "exported_sha256": "be66318f0583f374ed566781edb88e9edff94048655d855d3d49179b1a67a1c5",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/common_validation_20261120/verify_package.py",
+      "source": "experiments/temporal_aug_pilot/common_validation_20261120/verify_package.py",
+      "source_sha256": "2e60ae5d82d170f10d500d851a89c0196067d33a4754ddd0ed1cb2679ca4d1a5",
+      "exported_sha256": "2e60ae5d82d170f10d500d851a89c0196067d33a4754ddd0ed1cb2679ca4d1a5",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/final_lighting_evaluation_20261120/check_final_lighting_cpu.py",
+      "source": "experiments/temporal_aug_pilot/final_lighting_evaluation_20261120/check_final_lighting_cpu.py",
+      "source_sha256": "da2b2161b3b6fcfd6527dac08a4fe94f0c1966cac4000cb8262a10ce42136773",
+      "exported_sha256": "da2b2161b3b6fcfd6527dac08a4fe94f0c1966cac4000cb8262a10ce42136773",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/final_lighting_evaluation_20261120/common_validation_provenance.json",
+      "source": "experiments/temporal_aug_pilot/final_lighting_evaluation_20261120/common_validation_provenance.json",
+      "source_sha256": "f1c2df13c3e5c665e6f22f0683bd6758b559c5aa52530ebb1744aec1855aafc6",
+      "exported_sha256": "f1c2df13c3e5c665e6f22f0683bd6758b559c5aa52530ebb1744aec1855aafc6",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/final_lighting_evaluation_20261120/common_validation_runtime.json",
+      "source": "experiments/temporal_aug_pilot/final_lighting_evaluation_20261120/common_validation_runtime.json",
+      "source_sha256": "31c1ad6e2ee85ad63496886aefd7ad1f171b780e9c298e99139e315851968c6f",
+      "exported_sha256": "a8ac9f8a5516c653f6705a221365d68ed6bec553e6c0210b9d8a54500017a3a3",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/final_lighting_evaluation_20261120/cpu_validation.json",
+      "source": "experiments/temporal_aug_pilot/final_lighting_evaluation_20261120/cpu_validation.json",
+      "source_sha256": "fe6f0ab901ba7c9e567977ed903fa0f934c2d688d50f8b08e99c2f3054d69d43",
+      "exported_sha256": "fe6f0ab901ba7c9e567977ed903fa0f934c2d688d50f8b08e99c2f3054d69d43",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/final_lighting_evaluation_20261120/evaluate_final_lighting.py",
+      "source": "experiments/temporal_aug_pilot/final_lighting_evaluation_20261120/evaluate_final_lighting.py",
+      "source_sha256": "58149600e3ef2248be71e28f61fe30513e3529b801041d4644f681aadb2bea00",
+      "exported_sha256": "58149600e3ef2248be71e28f61fe30513e3529b801041d4644f681aadb2bea00",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/final_lighting_evaluation_20261120/external_lighting_rules.py",
+      "source": "experiments/temporal_aug_pilot/final_lighting_evaluation_20261120/external_lighting_rules.py",
+      "source_sha256": "8aca88143ce09456a843077d390e548a3c9b699534a62824a5da0d853f5c22ee",
+      "exported_sha256": "8aca88143ce09456a843077d390e548a3c9b699534a62824a5da0d853f5c22ee",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/final_lighting_evaluation_20261120/model_registry.json",
+      "source": "experiments/temporal_aug_pilot/final_lighting_evaluation_20261120/model_registry.json",
+      "source_sha256": "a6c311277f43f25fbf952fd6602267e8417472a27b12cacdd0244637f57fa51a",
+      "exported_sha256": "52fd7435e7632f96e06975cd0e99f67c9ba2a2d6b6a43815e00aa6b3859f2643",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/final_lighting_evaluation_20261120/package_manifest.json",
+      "source": "experiments/temporal_aug_pilot/final_lighting_evaluation_20261120/package_manifest.json",
+      "source_sha256": "b3d541e21bfe723fd623403c1acf2b17051ffd5202ed987cf32696e5d7c7b0ef",
+      "exported_sha256": "b3d541e21bfe723fd623403c1acf2b17051ffd5202ed987cf32696e5d7c7b0ef",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/final_lighting_evaluation_20261120/README.md",
+      "source": "experiments/temporal_aug_pilot/final_lighting_evaluation_20261120/README.md",
+      "source_sha256": "fd9d70dec87b6bb3c5d2a91927c57901897827ad0627399bfb333a997cf148ca",
+      "exported_sha256": "cead2ce2d59b1f42bd7bb83dd87c8b0dbcac09a6ef199ef96c9a9ee5a6b6f76f",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/final_lighting_evaluation_20261120/run_final_lighting.sh",
+      "source": "experiments/temporal_aug_pilot/final_lighting_evaluation_20261120/run_final_lighting.sh",
+      "source_sha256": "202b15a91856afc85ad6ae123e42773a869c01b4ce17cfff21516af1badcf432",
+      "exported_sha256": "202b15a91856afc85ad6ae123e42773a869c01b4ce17cfff21516af1badcf432",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/final_lighting_evaluation_20261120/shared_common_validation.py",
+      "source": "experiments/temporal_aug_pilot/final_lighting_evaluation_20261120/shared_common_validation.py",
+      "source_sha256": "819d59de2e17e466a11d4a99a3e547e8742f3937a1d6a0349299729b648d297d",
+      "exported_sha256": "819d59de2e17e466a11d4a99a3e547e8742f3937a1d6a0349299729b648d297d",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/final_lighting_evaluation_20261120/verify_package.py",
+      "source": "experiments/temporal_aug_pilot/final_lighting_evaluation_20261120/verify_package.py",
+      "source_sha256": "7994a804a1d812446cf6c4d1a1d564f540f717689bd53e59b13c9459aec577fd",
+      "exported_sha256": "7994a804a1d812446cf6c4d1a1d564f540f717689bd53e59b13c9459aec577fd",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/research_completion_20261120/check_completion_cpu.py",
+      "source": "experiments/temporal_aug_pilot/research_completion_20261120/check_completion_cpu.py",
+      "source_sha256": "2389cb77ed277f105a18ef7e00ecf8d74d62b9b5ac8ab9180d0e779602811cdb",
+      "exported_sha256": "2389cb77ed277f105a18ef7e00ecf8d74d62b9b5ac8ab9180d0e779602811cdb",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/research_completion_20261120/cpu_validation.json",
+      "source": "experiments/temporal_aug_pilot/research_completion_20261120/cpu_validation.json",
+      "source_sha256": "a4e693357ba6939752cbe282491651334bd7f82618767ac8043a71553abdf21f",
+      "exported_sha256": "a4e693357ba6939752cbe282491651334bd7f82618767ac8043a71553abdf21f",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/research_completion_20261120/external_lighting_rules.py",
+      "source": "experiments/temporal_aug_pilot/research_completion_20261120/external_lighting_rules.py",
+      "source_sha256": "8aca88143ce09456a843077d390e548a3c9b699534a62824a5da0d853f5c22ee",
+      "exported_sha256": "8aca88143ce09456a843077d390e548a3c9b699534a62824a5da0d853f5c22ee",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/research_completion_20261120/matched_noaug.py",
+      "source": "experiments/temporal_aug_pilot/research_completion_20261120/matched_noaug.py",
+      "source_sha256": "c38b7c740b9a36127431640ad0d4341c1a331d39a463b2cff7b64a8c9a927990",
+      "exported_sha256": "c38b7c740b9a36127431640ad0d4341c1a331d39a463b2cff7b64a8c9a927990",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/research_completion_20261120/package_manifest.json",
+      "source": "experiments/temporal_aug_pilot/research_completion_20261120/package_manifest.json",
+      "source_sha256": "d97f383a6e17d12f5993e09c94d9fccb346c8553758a2dbdac23572823e736b6",
+      "exported_sha256": "d97f383a6e17d12f5993e09c94d9fccb346c8553758a2dbdac23572823e736b6",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/research_completion_20261120/probe_external_lighting.py",
+      "source": "experiments/temporal_aug_pilot/research_completion_20261120/probe_external_lighting.py",
+      "source_sha256": "ee04dfe795c83dccb9a209611806d287eea41bdc573bac658e312a7138b5526f",
+      "exported_sha256": "ee04dfe795c83dccb9a209611806d287eea41bdc573bac658e312a7138b5526f",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/research_completion_20261120/README.md",
+      "source": "experiments/temporal_aug_pilot/research_completion_20261120/README.md",
+      "source_sha256": "2b57fe8352fcc44087a85278595c9d73b122cf3b4f1e359872da6ca131fe77eb",
+      "exported_sha256": "7c65f49b1c4e5e57bf42229a668c7fa18b3ccf042aee8122d0aa33299e71763d",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/research_completion_20261120/run_completion.sh",
+      "source": "experiments/temporal_aug_pilot/research_completion_20261120/run_completion.sh",
+      "source_sha256": "99813b6c93d069ace2518e48c4fe593b898ce492f5219ea8eb94de1d39521631",
+      "exported_sha256": "99813b6c93d069ace2518e48c4fe593b898ce492f5219ea8eb94de1d39521631",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/research_completion_20261120/upstream/source_provenance.json",
+      "source": "experiments/temporal_aug_pilot/research_completion_20261120/upstream/source_provenance.json",
+      "source_sha256": "03c292cf188a764f5b8a116a10ef20a7f427b7e83347019a7c57b5cc1bb339bb",
+      "exported_sha256": "03c292cf188a764f5b8a116a10ef20a7f427b7e83347019a7c57b5cc1bb339bb",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/research_completion_20261120/verify_package.py",
+      "source": "experiments/temporal_aug_pilot/research_completion_20261120/verify_package.py",
+      "source_sha256": "b6edc5869a8240a83e4ddc82f1299ea946e4ab3381bbc83eeedad6de99823e68",
+      "exported_sha256": "b6edc5869a8240a83e4ddc82f1299ea946e4ab3381bbc83eeedad6de99823e68",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/mh_external_20261125/check_mh_cpu.py",
+      "source": "experiments/temporal_aug_pilot/mh_external_20261125/check_mh_cpu.py",
+      "source_sha256": "51123b32618de99b0c33af7fb981903f12327120a8e2674c64b28b1dec517f85",
+      "exported_sha256": "51123b32618de99b0c33af7fb981903f12327120a8e2674c64b28b1dec517f85",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/mh_external_20261125/common_validation_provenance.json",
+      "source": "experiments/temporal_aug_pilot/mh_external_20261125/common_validation_provenance.json",
+      "source_sha256": "f1c2df13c3e5c665e6f22f0683bd6758b559c5aa52530ebb1744aec1855aafc6",
+      "exported_sha256": "f1c2df13c3e5c665e6f22f0683bd6758b559c5aa52530ebb1744aec1855aafc6",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/mh_external_20261125/common_validation_runtime.json",
+      "source": "experiments/temporal_aug_pilot/mh_external_20261125/common_validation_runtime.json",
+      "source_sha256": "31c1ad6e2ee85ad63496886aefd7ad1f171b780e9c298e99139e315851968c6f",
+      "exported_sha256": "a8ac9f8a5516c653f6705a221365d68ed6bec553e6c0210b9d8a54500017a3a3",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/mh_external_20261125/dataset_spec.json",
+      "source": "experiments/temporal_aug_pilot/mh_external_20261125/dataset_spec.json",
+      "source_sha256": "55e8231447228e7727d5fd0f4e4bf6ca3c974e5eb32294ef57df5a2447882fb0",
+      "exported_sha256": "55e8231447228e7727d5fd0f4e4bf6ca3c974e5eb32294ef57df5a2447882fb0",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/mh_external_20261125/evaluate_mh_main.py",
+      "source": "experiments/temporal_aug_pilot/mh_external_20261125/evaluate_mh_main.py",
+      "source_sha256": "2044f66e85e8fdb3400321f480743a0dbd37138422bc28a0aa1bf7bfed7c0494",
+      "exported_sha256": "2044f66e85e8fdb3400321f480743a0dbd37138422bc28a0aa1bf7bfed7c0494",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/mh_external_20261125/expected_environment_metadata.json",
+      "source": "experiments/temporal_aug_pilot/mh_external_20261125/expected_environment_metadata.json",
+      "source_sha256": "020aadd2a92776844deace9bb90e02e38d6502205de6d4b860977ca0b62dd361",
+      "exported_sha256": "020aadd2a92776844deace9bb90e02e38d6502205de6d4b860977ca0b62dd361",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/mh_external_20261125/model_registry.json",
+      "source": "experiments/temporal_aug_pilot/mh_external_20261125/model_registry.json",
+      "source_sha256": "a6c311277f43f25fbf952fd6602267e8417472a27b12cacdd0244637f57fa51a",
+      "exported_sha256": "52fd7435e7632f96e06975cd0e99f67c9ba2a2d6b6a43815e00aa6b3859f2643",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/mh_external_20261125/package_manifest.json",
+      "source": "experiments/temporal_aug_pilot/mh_external_20261125/package_manifest.json",
+      "source_sha256": "098834ab3cf8cd26f9398a4dc6fec90c0baaecca212a7543b2eb7f7a23c531d8",
+      "exported_sha256": "b9e454e9b6d51bcf66c2492051368d0b0b09350b55b4e1965da0d8563f825065",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/mh_external_20261125/prepare_and_probe_mh.py",
+      "source": "experiments/temporal_aug_pilot/mh_external_20261125/prepare_and_probe_mh.py",
+      "source_sha256": "c05c68d4c4f7d931db727f53fdfba5890ecfff4101a747e2e8f7df2e2771b99c",
+      "exported_sha256": "c05c68d4c4f7d931db727f53fdfba5890ecfff4101a747e2e8f7df2e2771b99c",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/mh_external_20261125/README.md",
+      "source": "experiments/temporal_aug_pilot/mh_external_20261125/README.md",
+      "source_sha256": "f726c770a1ea6e05971bed6a3374f0d5b82b48eee40ac810a0b9d25da32dbc36",
+      "exported_sha256": "b902387089c977f1aac7d41bf2bb1c38f5431f009d095db670727a9aca2c2bad",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/mh_external_20261125/run_mh_external.sh",
+      "source": "experiments/temporal_aug_pilot/mh_external_20261125/run_mh_external.sh",
+      "source_sha256": "28194ae1b37590137524416cfb85a7dbc073e4512e37043288bd674a61915d41",
+      "exported_sha256": "28194ae1b37590137524416cfb85a7dbc073e4512e37043288bd674a61915d41",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/mh_external_20261125/run_mh_main.sh",
+      "source": "experiments/temporal_aug_pilot/mh_external_20261125/run_mh_main.sh",
+      "source_sha256": "1738d9bc99561919d54c08a7c9ed56c61f505f5b91c9bac438c515967a4a1351",
+      "exported_sha256": "1738d9bc99561919d54c08a7c9ed56c61f505f5b91c9bac438c515967a4a1351",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/mh_external_20261125/sensitivity_helpers.py",
+      "source": "experiments/temporal_aug_pilot/mh_external_20261125/sensitivity_helpers.py",
+      "source_sha256": "85a806ed058ca2a4f9629558a6d0b1441c82b0e2d8cf53960ae67a156035259a",
+      "exported_sha256": "85a806ed058ca2a4f9629558a6d0b1441c82b0e2d8cf53960ae67a156035259a",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/mh_external_20261125/shared_validation.py",
+      "source": "experiments/temporal_aug_pilot/mh_external_20261125/shared_validation.py",
+      "source_sha256": "819d59de2e17e466a11d4a99a3e547e8742f3937a1d6a0349299729b648d297d",
+      "exported_sha256": "819d59de2e17e466a11d4a99a3e547e8742f3937a1d6a0349299729b648d297d",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/mh_external_20261125/smoke_mh_main.py",
+      "source": "experiments/temporal_aug_pilot/mh_external_20261125/smoke_mh_main.py",
+      "source_sha256": "ee27fa7bfb5a53a3574b5ebc8c74d8dbd4e0f9cf4db0b58979b6f15412d10179",
+      "exported_sha256": "ee27fa7bfb5a53a3574b5ebc8c74d8dbd4e0f9cf4db0b58979b6f15412d10179",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/mh_external_20261125/verify_package.py",
+      "source": "experiments/temporal_aug_pilot/mh_external_20261125/verify_package.py",
+      "source_sha256": "99e5fa5152894e32ec092e4ba3b517c8d6c333743ca7472562d04b32f89c2219",
+      "exported_sha256": "99e5fa5152894e32ec092e4ba3b517c8d6c333743ca7472562d04b32f89c2219",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/brightness_sensitivity_20261125/check_sensitivity_cpu.py",
+      "source": "experiments/temporal_aug_pilot/brightness_sensitivity_20261125/check_sensitivity_cpu.py",
+      "source_sha256": "c93e87203ac61f63b53c174c24e9d4f49a9ddc8c7b3846f56dc88aa36d4e3e88",
+      "exported_sha256": "c93e87203ac61f63b53c174c24e9d4f49a9ddc8c7b3846f56dc88aa36d4e3e88",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/brightness_sensitivity_20261125/common_validation_provenance.json",
+      "source": "experiments/temporal_aug_pilot/brightness_sensitivity_20261125/common_validation_provenance.json",
+      "source_sha256": "f1c2df13c3e5c665e6f22f0683bd6758b559c5aa52530ebb1744aec1855aafc6",
+      "exported_sha256": "f1c2df13c3e5c665e6f22f0683bd6758b559c5aa52530ebb1744aec1855aafc6",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/brightness_sensitivity_20261125/common_validation_runtime.json",
+      "source": "experiments/temporal_aug_pilot/brightness_sensitivity_20261125/common_validation_runtime.json",
+      "source_sha256": "31c1ad6e2ee85ad63496886aefd7ad1f171b780e9c298e99139e315851968c6f",
+      "exported_sha256": "a8ac9f8a5516c653f6705a221365d68ed6bec553e6c0210b9d8a54500017a3a3",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/brightness_sensitivity_20261125/cpu_validation.json",
+      "source": "experiments/temporal_aug_pilot/brightness_sensitivity_20261125/cpu_validation.json",
+      "source_sha256": "1372963ec7b896a18918c30336b318ce78f619844b6b7124d05f06615dd811d3",
+      "exported_sha256": "1372963ec7b896a18918c30336b318ce78f619844b6b7124d05f06615dd811d3",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/brightness_sensitivity_20261125/evaluate_sensitivity.py",
+      "source": "experiments/temporal_aug_pilot/brightness_sensitivity_20261125/evaluate_sensitivity.py",
+      "source_sha256": "85a806ed058ca2a4f9629558a6d0b1441c82b0e2d8cf53960ae67a156035259a",
+      "exported_sha256": "85a806ed058ca2a4f9629558a6d0b1441c82b0e2d8cf53960ae67a156035259a",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/brightness_sensitivity_20261125/model_registry.json",
+      "source": "experiments/temporal_aug_pilot/brightness_sensitivity_20261125/model_registry.json",
+      "source_sha256": "a6c311277f43f25fbf952fd6602267e8417472a27b12cacdd0244637f57fa51a",
+      "exported_sha256": "52fd7435e7632f96e06975cd0e99f67c9ba2a2d6b6a43815e00aa6b3859f2643",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/brightness_sensitivity_20261125/package_manifest.json",
+      "source": "experiments/temporal_aug_pilot/brightness_sensitivity_20261125/package_manifest.json",
+      "source_sha256": "a2df5ee54991f9c73288abd5200ef24ab5b07b6212f5d21aa58e2d239ddd583b",
+      "exported_sha256": "a2df5ee54991f9c73288abd5200ef24ab5b07b6212f5d21aa58e2d239ddd583b",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/brightness_sensitivity_20261125/README.md",
+      "source": "experiments/temporal_aug_pilot/brightness_sensitivity_20261125/README.md",
+      "source_sha256": "3a7d586b6dc577b071a9cc8e0a1565db128ac64ab5a1f5f51982b41b432dd957",
+      "exported_sha256": "95aad0f0354f50061d22853880d41ef64422ff2afc2a30a740fd90c411ec6b71",
+      "transformation": "Privacy redaction of personal or server paths; original source SHA256 retained"
+    },
+    {
+      "path": "research/brightness_sensitivity_20261125/run_sensitivity.sh",
+      "source": "experiments/temporal_aug_pilot/brightness_sensitivity_20261125/run_sensitivity.sh",
+      "source_sha256": "888d114153f66355a77fc91cd4096b95c3b0b7ef0863558d71793091c631ec04",
+      "exported_sha256": "888d114153f66355a77fc91cd4096b95c3b0b7ef0863558d71793091c631ec04",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/brightness_sensitivity_20261125/shared_validation.py",
+      "source": "experiments/temporal_aug_pilot/brightness_sensitivity_20261125/shared_validation.py",
+      "source_sha256": "819d59de2e17e466a11d4a99a3e547e8742f3937a1d6a0349299729b648d297d",
+      "exported_sha256": "819d59de2e17e466a11d4a99a3e547e8742f3937a1d6a0349299729b648d297d",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "research/brightness_sensitivity_20261125/verify_package.py",
+      "source": "experiments/temporal_aug_pilot/brightness_sensitivity_20261125/verify_package.py",
+      "source_sha256": "6334a5de937868c7ec877cc0ae969fdad4816105a9f47d812c5bb9462bb7c975",
+      "exported_sha256": "6334a5de937868c7ec877cc0ae969fdad4816105a9f47d812c5bb9462bb7c975",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/baseline_20261102_165306/epoch_metrics.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/baseline_20261102_165306/epoch_metrics.csv",
+      "source_sha256": "f03a900c6b6ec353545254cf430047faefb5e0b4ed4221c401e2a7a148630491",
+      "exported_sha256": "f03a900c6b6ec353545254cf430047faefb5e0b4ed4221c401e2a7a148630491",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/brightness_aug_20261102_194131/comparison_metrics.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_aug_20261102_194131/comparison_metrics.csv",
+      "source_sha256": "c3b8787a865e63334f8c8cb2df9cceb910fcfc9f45ab417be58378221db99805",
+      "exported_sha256": "c3b8787a865e63334f8c8cb2df9cceb910fcfc9f45ab417be58378221db99805",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/brightness_mixed_20261111_175138_22321/epoch_metrics.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_mixed_20261111_175138_22321/epoch_metrics.csv",
+      "source_sha256": "03ed6a3b9dc328a720c56685e784f41b02ab73fdb69e838b20566e1864830208",
+      "exported_sha256": "03ed6a3b9dc328a720c56685e784f41b02ab73fdb69e838b20566e1864830208",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/brightness_mixed_20261111_175138_22321/final_metrics.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_mixed_20261111_175138_22321/final_metrics.csv",
+      "source_sha256": "0a4b8b0e8874c808337b4de0d7fa91ee6d9bb51c4cc2433915f974c540435841",
+      "exported_sha256": "391712bb5390058400f766c56572b76148a3f8e1e906b0837b8ca5a3002c4508",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/brightness_mixed_20261111_175138_22321/verified_mixed_training_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_mixed_20261111_175138_22321/verified_mixed_training_analysis.json",
+      "source_sha256": "ac6008ba000bcd978c2604650dc1b00a44fac431fe2f98a9445b79a0083cb8fe",
+      "exported_sha256": "8538cabbfc37709ece19d132bfa303ad03819143b8f7ea1172bda7658487b065",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/brightness_order_20261110_153533_961/epoch_metrics.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_order_20261110_153533_961/epoch_metrics.csv",
+      "source_sha256": "92338d698a02a564a9a0380c095a8c62d4c13a47539cc29c259b0be9a3a0880d",
+      "exported_sha256": "92338d698a02a564a9a0380c095a8c62d4c13a47539cc29c259b0be9a3a0880d",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/brightness_order_20261110_153533_961/final_metrics.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_order_20261110_153533_961/final_metrics.csv",
+      "source_sha256": "284322cdf077f1bc6a599dfbb70d1def4942ab394b2205c18d27d7662b0640fc",
+      "exported_sha256": "b2c5119bd4ea7873851220b6b7d6e7296247227e344a5790011909f5768ffe70",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/brightness_order_20261110_153533_961/verified_training_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_order_20261110_153533_961/verified_training_analysis.json",
+      "source_sha256": "313ebae7bfc1c9fbb835569a1e9cb7ef613b7b88a7094e92382b54af8ce7e65d",
+      "exported_sha256": "d750686e1a47910ddc76967f61d345d018e915175ce487aba3408f9cd2b9edc2",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/brightness_order_eval_main_20261111_102019_15623/condition_comparison.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_order_eval_main_20261111_102019_15623/condition_comparison.csv",
+      "source_sha256": "643535b83e49e1c64cce8847caa856d23b308856466751ef02e63e41d27bab92",
+      "exported_sha256": "643535b83e49e1c64cce8847caa856d23b308856466751ef02e63e41d27bab92",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/brightness_order_eval_main_20261111_102019_15623/seed_success_rates_verified.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_order_eval_main_20261111_102019_15623/seed_success_rates_verified.csv",
+      "source_sha256": "96aa5db123dee789304802da2e996ab5240ec85085bc0552119e196a476d0521",
+      "exported_sha256": "96aa5db123dee789304802da2e996ab5240ec85085bc0552119e196a476d0521",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/brightness_order_eval_main_20261111_102019_15623/verified_evaluation_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_order_eval_main_20261111_102019_15623/verified_evaluation_analysis.json",
+      "source_sha256": "2a7430a5a2aa7e107546326c02b52f4ae9357e75cd9231071a047b8d9f0574db",
+      "exported_sha256": "16f1178090f361e27beeba65fe2bb229439200ad2731f9de4a94e3e276983d0c",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/brightness_repeat50_20261109_231241_3999/verified_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_repeat50_20261109_231241_3999/verified_analysis.json",
+      "source_sha256": "f165a26c03b7345915eb336cc8d37019ddfd2bb4f8a96d6f666a12a322ed3ef8",
+      "exported_sha256": "3445daff4954a1e1d51f37d3721e1510627c6775c357f190b4832888240943f0",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/brightness_repeat_20261109_210724_14174/verified_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_repeat_20261109_210724_14174/verified_analysis.json",
+      "source_sha256": "7d9027bd6787a870145eac446677df1ee62cf63eda2d69fb5a3f99dbb85d9814",
+      "exported_sha256": "0d68b3bfc207836e6d0b94b375a6334959e6c78c3ea49f81c9f9db748f552687",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/brightness_sensitivity_20261125_120848_3391283/verified_brightness_sensitivity_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_sensitivity_20261125_120848_3391283/verified_brightness_sensitivity_analysis.json",
+      "source_sha256": "c0fdc3236ccc0dc0bb498688e4b9b99e062704c468309daf79db44ba694b32e1",
+      "exported_sha256": "8d8d33516f1e03d4ad1a317e6b953b3a994a758b68dfc4b0a1aa19369b8d994d",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/brightness_variance_20261118_003541_15831/epoch_metrics.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_variance_20261118_003541_15831/epoch_metrics.csv",
+      "source_sha256": "fd404b55aa1e00b1fbd98cc95cdde0ebcac61f1c1f5cf522f9eca4745baabb3c",
+      "exported_sha256": "fd404b55aa1e00b1fbd98cc95cdde0ebcac61f1c1f5cf522f9eca4745baabb3c",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/brightness_variance_20261118_003541_15831/paired_seed_differences.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_variance_20261118_003541_15831/paired_seed_differences.csv",
+      "source_sha256": "bcc3e4646a0ee5dedc67406bc8b74d52e188feec634e416b73cff95916893bfe",
+      "exported_sha256": "bcc3e4646a0ee5dedc67406bc8b74d52e188feec634e416b73cff95916893bfe",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/brightness_variance_20261118_003541_15831/seed_metrics.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_variance_20261118_003541_15831/seed_metrics.csv",
+      "source_sha256": "c69aba33397f6fccc989af75fa26f7ba808b5433fc7ee6e6c22d81f3b8920b17",
+      "exported_sha256": "c69aba33397f6fccc989af75fa26f7ba808b5433fc7ee6e6c22d81f3b8920b17",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/brightness_variance_20261118_003541_15831/verified_smoke_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_variance_20261118_003541_15831/verified_smoke_analysis.json",
+      "source_sha256": "31da1d53c30c513e406062541cd14e07f4fe28083a8bec1df07121e4275dc85c",
+      "exported_sha256": "54f3e97a8165b5d0e83a13f89994e840904280073b09bf1b26875921116f00e0",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/brightness_variance_20261118_003541_15831/verified_training_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_variance_20261118_003541_15831/verified_training_analysis.json",
+      "source_sha256": "f9c0681d9fa1e6ab071c8c880421562e76268b31292b7c02c81da05064e4b8ee",
+      "exported_sha256": "984df491feea467faa168dd20209bc28f8e710a734c7f2cbf6fe8c7f65803eef",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/brightness_variance_eval_main_20261118_110836_8205/case_comparison.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_variance_eval_main_20261118_110836_8205/case_comparison.csv",
+      "source_sha256": "23d2115de6cef5a808c710b1a0aae727eb53a491b85273b7a7bd85c74da3ce3e",
+      "exported_sha256": "23d2115de6cef5a808c710b1a0aae727eb53a491b85273b7a7bd85c74da3ce3e",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/brightness_variance_eval_main_20261118_110836_8205/condition_success_rates.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_variance_eval_main_20261118_110836_8205/condition_success_rates.csv",
+      "source_sha256": "acf779e007913707d951791176d74139f1b464f551306dc58b29f52a29fa5d6c",
+      "exported_sha256": "acf779e007913707d951791176d74139f1b464f551306dc58b29f52a29fa5d6c",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/brightness_variance_eval_main_20261118_110836_8205/mse_success_join.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_variance_eval_main_20261118_110836_8205/mse_success_join.csv",
+      "source_sha256": "7cf8e0e0c62bed654bf470b4b2f0b04d0cd167c79444a371772bcb62078b4703",
+      "exported_sha256": "7cf8e0e0c62bed654bf470b4b2f0b04d0cd167c79444a371772bcb62078b4703",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/brightness_variance_eval_main_20261118_110836_8205/paired_seed_differences.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_variance_eval_main_20261118_110836_8205/paired_seed_differences.csv",
+      "source_sha256": "131d466202ea1a3b538373109f9db6c4f12a22bce3e1cbd0443e23bd760ded1a",
+      "exported_sha256": "131d466202ea1a3b538373109f9db6c4f12a22bce3e1cbd0443e23bd760ded1a",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/brightness_variance_eval_main_20261118_110836_8205/seed_success_rates_verified.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_variance_eval_main_20261118_110836_8205/seed_success_rates_verified.csv",
+      "source_sha256": "a93bea435258d2982cf31e553b20f55dcdc2615bd9a5ad83e2bd26e8b1cac2dd",
+      "exported_sha256": "a93bea435258d2982cf31e553b20f55dcdc2615bd9a5ad83e2bd26e8b1cac2dd",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/brightness_variance_eval_main_20261118_110836_8205/verified_evaluation_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/brightness_variance_eval_main_20261118_110836_8205/verified_evaluation_analysis.json",
+      "source_sha256": "798c69b7e5e4e359e4256e0a5cb0c8f127f0ce48ce6d002024639a97a99914ad",
+      "exported_sha256": "798c69b7e5e4e359e4256e0a5cb0c8f127f0ce48ce6d002024639a97a99914ad",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/common_mse_diagnostic_20261120_204530_100222/verified_numeric_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/common_mse_diagnostic_20261120_204530_100222/verified_numeric_analysis.json",
+      "source_sha256": "353ebfbf99fadf17623b545d597fb0b79dedcbfccdbf090acbfcffa6efaceaf5",
+      "exported_sha256": "353ebfbf99fadf17623b545d597fb0b79dedcbfccdbf090acbfcffa6efaceaf5",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/common_validation_fp32_20261120_205150_102891/action_component_mse.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/common_validation_fp32_20261120_205150_102891/action_component_mse.csv",
+      "source_sha256": "5eda0b16842c4aed27ca0361bf32d80ec88277179631ee28be3cc4280a5763a9",
+      "exported_sha256": "5eda0b16842c4aed27ca0361bf32d80ec88277179631ee28be3cc4280a5763a9",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/common_validation_fp32_20261120_205150_102891/condition_mse.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/common_validation_fp32_20261120_205150_102891/condition_mse.csv",
+      "source_sha256": "fa14162a4f36705222893e5ff66b7fcddf96dd509620b1bad75bd4f82112aa43",
+      "exported_sha256": "fa14162a4f36705222893e5ff66b7fcddf96dd509620b1bad75bd4f82112aa43",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/common_validation_fp32_20261120_205150_102891/model_mse.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/common_validation_fp32_20261120_205150_102891/model_mse.csv",
+      "source_sha256": "dcc198b3cc203944b28d97a56d89339f75bc7b5def6c2d23e239cb058b1c6802",
+      "exported_sha256": "dcc198b3cc203944b28d97a56d89339f75bc7b5def6c2d23e239cb058b1c6802",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/common_validation_fp32_20261120_205150_102891/verified_common_validation_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/common_validation_fp32_20261120_205150_102891/verified_common_validation_analysis.json",
+      "source_sha256": "6c36ee7ce92b1d0b1e61a227153a1360da1ecbda74dea3617fc2b86b54049226",
+      "exported_sha256": "ef1d5abcd89139539b629940aab570665232d4289768407c23edc0598f79c465",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/external_lift_data_audit_20261125/verified_external_data_audit.json",
+      "source": "experiments/temporal_aug_pilot/analysis/external_lift_data_audit_20261125/verified_external_data_audit.json",
+      "source_sha256": "d187cbeac64e892d34d22a809d4d71a14613f166a57b005c6291cd6d650f7694",
+      "exported_sha256": "1cde18b535a163fb85d64ea090d18351ab9f5714d7acca2810db6ac885bd2bec",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/external_lighting_probe_20261120_195356_79427/verified_probe_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/external_lighting_probe_20261120_195356_79427/verified_probe_analysis.json",
+      "source_sha256": "33de77fb35a6d5d8b79f78ba7aa26beb0c4d1a0028b63bda6889e9e9d93757c4",
+      "exported_sha256": "dca6129e92fa301744316ddd9b5ac9cd9e950c877fea0d45e00128634667c34e",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/final_lighting_eval_20261120_211716_113812/verified_final_lighting_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/final_lighting_eval_20261120_211716_113812/verified_final_lighting_analysis.json",
+      "source_sha256": "d3f479b47acc0517de6126285efd05cb42da30707338c0e4083d60bb324ba1c1",
+      "exported_sha256": "db26fab440567b365da4a22caee5312bc8825ab50578198f09f5e2a82759b7b9",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/gripper_error_analysis_20261125/verified_gripper_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/gripper_error_analysis_20261125/verified_gripper_analysis.json",
+      "source_sha256": "5da800f7fbf924a540857054f3af2940c4e52d098e70b5792e68b23295526979",
+      "exported_sha256": "21c5485f8945ee696b664a3cdd00a5e0d1a4de8a44f6a99e0d401521d371bb4e",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/matched_noaug_20261120_194343_73248/epoch_metrics.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/matched_noaug_20261120_194343_73248/epoch_metrics.csv",
+      "source_sha256": "f8d863e2f01cbcc6cd2f63ba8e56de9b99fbdb27b94e29c7b207bb76cedd00e4",
+      "exported_sha256": "f8d863e2f01cbcc6cd2f63ba8e56de9b99fbdb27b94e29c7b207bb76cedd00e4",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/matched_noaug_20261120_194343_73248/seed_metrics.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/matched_noaug_20261120_194343_73248/seed_metrics.csv",
+      "source_sha256": "d7bb9a78558124d15b5dbcbdb6bafefbb560543698c06fb9ff1c5dcb9415a278",
+      "exported_sha256": "d7bb9a78558124d15b5dbcbdb6bafefbb560543698c06fb9ff1c5dcb9415a278",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/matched_noaug_20261120_194343_73248/verified_training_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/matched_noaug_20261120_194343_73248/verified_training_analysis.json",
+      "source_sha256": "593ea213d8bdb4eb9ef26ce258c517e3ad2625a35613370a67bf03931543f9bd",
+      "exported_sha256": "bca4aa462608e4b6acb2128c1cde071941bdb775f95d76af8997d95d6f4a089f",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/mh_external_main_20261125/verified_mh_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/mh_external_main_20261125/verified_mh_analysis.json",
+      "source_sha256": "1affb2a643fbd567ea50240a06d5f914d36eed22c79076bf776a83275a17ca5a",
+      "exported_sha256": "2ca5e5486001d43797fb8da6e21391d6791d37994c4d94d995a6a071a479a25a",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/mixed_direction_eval_main_20261111_183411_9246/condition_comparison.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/mixed_direction_eval_main_20261111_183411_9246/condition_comparison.csv",
+      "source_sha256": "9eddc76fc3a491f4f41937b28793d28f61e1db64594e65a3fc261150628b3757",
+      "exported_sha256": "9eddc76fc3a491f4f41937b28793d28f61e1db64594e65a3fc261150628b3757",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/mixed_direction_eval_main_20261111_183411_9246/mixed_minus_control.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/mixed_direction_eval_main_20261111_183411_9246/mixed_minus_control.csv",
+      "source_sha256": "8fe22b915a84cb78f0ebb5207934f30791504ae0a7709dfc2dd0e8e763483542",
+      "exported_sha256": "8fe22b915a84cb78f0ebb5207934f30791504ae0a7709dfc2dd0e8e763483542",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/mixed_direction_eval_main_20261111_183411_9246/seed_success_rates_verified.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/mixed_direction_eval_main_20261111_183411_9246/seed_success_rates_verified.csv",
+      "source_sha256": "bf235eb60afac0c26b3313fbe492aa4461792bb4c2c42079d7d65fa9f26c741b",
+      "exported_sha256": "bf235eb60afac0c26b3313fbe492aa4461792bb4c2c42079d7d65fa9f26c741b",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/mixed_direction_eval_main_20261111_183411_9246/verified_mixed_evaluation_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/mixed_direction_eval_main_20261111_183411_9246/verified_mixed_evaluation_analysis.json",
+      "source_sha256": "c11e582150eb6b3127a5f65c7fd0750989dd2cf3cd983b7c22cafab1433909c7",
+      "exported_sha256": "c6e36060e2e7eefd053117ef0ea494d4908eaa845003e1d1860856e68d29bb5b",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/order_diagnostic12_20261111_173001_13085/diagnostic_metrics.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/order_diagnostic12_20261111_173001_13085/diagnostic_metrics.csv",
+      "source_sha256": "445d9f81fd7e474336b8080ac464764df14aefb7c1f0b5d03571663ff6111558",
+      "exported_sha256": "445d9f81fd7e474336b8080ac464764df14aefb7c1f0b5d03571663ff6111558",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/order_diagnostic12_20261111_173001_13085/verified_diagnostic_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/order_diagnostic12_20261111_173001_13085/verified_diagnostic_analysis.json",
+      "source_sha256": "fb9f963d595ba9d3d4e42f2891fc2f7c396d3e44a36dba98eca03d360995c37e",
+      "exported_sha256": "6887b26b4695f4e2b03a28815ce0add8e75d7eeabda861fc005843c2b1696687",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/paired_clean_main_20261103_142328/case_outcomes.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/paired_clean_main_20261103_142328/case_outcomes.csv",
+      "source_sha256": "6a6b242ec70307b95996492b8cfdb9d1f9e709e9075a36a0c1552c5f4d8c8955",
+      "exported_sha256": "6a6b242ec70307b95996492b8cfdb9d1f9e709e9075a36a0c1552c5f4d8c8955",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/paired_clean_main_20261103_142328/model_metrics.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/paired_clean_main_20261103_142328/model_metrics.csv",
+      "source_sha256": "aeec0f819f14641c941cb690e28e52a101140a8d6f1ef5c17594d0afb422bcc4",
+      "exported_sha256": "aeec0f819f14641c941cb690e28e52a101140a8d6f1ef5c17594d0afb422bcc4",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/paired_clean_main_20261103_142328/paired_comparisons.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/paired_clean_main_20261103_142328/paired_comparisons.csv",
+      "source_sha256": "2f2d67c023c4ff7391170bca3533633a6d0cb195a54436decdc460d1c31441f6",
+      "exported_sha256": "2f2d67c023c4ff7391170bca3533633a6d0cb195a54436decdc460d1c31441f6",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/paired_clean_main_20261103_142328/verified_analysis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/paired_clean_main_20261103_142328/verified_analysis.json",
+      "source_sha256": "fc18f18d8370fc76c570fcd74d8d9226ec23bc7529f464bb5d26509fc1bb99d9",
+      "exported_sha256": "f5065d0b7ef9c094ac328368104f01d7ab98ef985767165d2c6dcaf7e9b484d4",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "results/evidence/RQ1_RQ2_synthesis_2026-11-18/stage_comparison.csv",
+      "source": "experiments/temporal_aug_pilot/analysis/RQ1_RQ2_synthesis_2026-11-18/stage_comparison.csv",
+      "source_sha256": "b6efc28008939e05bfdfd88a378605cfbc87d0d3edf0179f39834583d5eae9ee",
+      "exported_sha256": "b6efc28008939e05bfdfd88a378605cfbc87d0d3edf0179f39834583d5eae9ee",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/evidence/RQ1_RQ2_synthesis_2026-11-18/verified_synthesis.json",
+      "source": "experiments/temporal_aug_pilot/analysis/RQ1_RQ2_synthesis_2026-11-18/verified_synthesis.json",
+      "source_sha256": "5ba0cff8f70976d16fa98fc68e2cf553d6f013c1c9a07285c01a83fd777b4ca2",
+      "exported_sha256": "523ceea15e9e5fb425db126d9d8455e2ae537c7f1868537ece2c386daba0faaa",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "environment/env_vision_2026-10-30.json",
+      "source": "experiments/temporal_aug_pilot/server_evidence/logs/env_vision_2026-10-30.json",
+      "source_sha256": "8d7e042cdaace1c1aa125a78a7f624f41afec5413725723c3484cc49fcc9dc0c",
+      "exported_sha256": "3a6c8da36a11f17cc9d5ace58eb9c0b8998abd09e630117c1644119e575bd8b6",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "environment/env_gpu_2026-10-30.json",
+      "source": "experiments/temporal_aug_pilot/server_evidence/logs/env_gpu_2026-10-30.json",
+      "source_sha256": "7abfbdee0395da804ff471fa33e8fa066570cdf5a6ad13ac9fb99579d18b5500",
+      "exported_sha256": "ba95226dc7a9dcb2bb70b09f877b51aa2f75ed68c244d41f40fdd484fb10325f",
+      "transformation": "local path redaction"
+    },
+    {
+      "path": "archive/2026-11-18-rq1-rq2-synthesis.md",
+      "source": "experiments/temporal_aug_pilot/analysis/RQ1_RQ2_synthesis_2026-11-18/RQ1_RQ2_결과와주장_통합정리.md",
+      "source_sha256": "32cc9ae2a5e990c4bb92413eafbc4d56157f633376a5d6766e69d826c0d7feb4",
+      "exported_sha256": "32cc9ae2a5e990c4bb92413eafbc4d56157f633376a5d6766e69d826c0d7feb4",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "archive/2026-10-29-code-audit.md",
+      "source": "research_notes/code_audit_2026-10-29/RoboSplat_robomimic_공개코드_검증.md",
+      "source_sha256": "45a0984ade9e2dca669cfa7b43cde32bca390f80487e02c80e6d3a9d5ab66c0b",
+      "exported_sha256": "45a0984ade9e2dca669cfa7b43cde32bca390f80487e02c80e6d3a9d5ab66c0b",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "path": "results/protocols/final_lighting_plan.json",
+      "source": "local-archive/final_lighting_evaluation_latest.zip::final_lighting_eval_20261120_211716_113812/plan.json",
+      "source_sha256": "b9976e0ff47e7f6a96624a3bf8926020dd4805e35a22d37cc7e10670bee98da3",
+      "exported_sha256": "6a47e3af44c0a849ccdfe0b89e6a6bdc9ab7015a75b4a09eee221a44c21c3c31",
+      "transformation": "local path redaction; trailing newline normalized"
+    },
+    {
+      "path": "results/protocols/final_lighting_summary.json",
+      "source": "local-archive/final_lighting_evaluation_latest.zip::final_lighting_eval_20261120_211716_113812/summary.json",
+      "source_sha256": "7125ad58d60a1805a74a4e769d1ba506f7346796516d495f9edd970ef2f9a10e",
+      "exported_sha256": "58bde773d8982fcf963e2377112c75e03ebda3299c2ceb6478c603103def1634",
+      "transformation": "local path redaction; trailing newline normalized"
+    },
+    {
+      "archive": "final_lighting_evaluation_latest.zip",
+      "archive_sha256": "eba6f7a7b446797f356e0a6b1067b2471e6e151a369a5d6aeb692b929191d33c",
+      "export": "results/tables/final_lighting_episodes.csv",
+      "exported_episodes": 2100,
+      "transformation": "selected non-identifying main episode fields; smoke excluded"
+    },
+    {
+      "path": "results/protocols/mh_plan.json",
+      "source": "local-archive/mh_external_main_latest.zip::mh_external_main_20261125_155211_3527689_obsfix_rgbfix/plan.json",
+      "source_sha256": "db6cf7455eb37e241ca2205016470bd9cb53ef9dba2b406862fb406fb8089baa",
+      "exported_sha256": "b9f1d99e54e4490183304001e0e7135079fc2ff5ec34a612a4d0fa3d78d57d63",
+      "transformation": "local path redaction; trailing newline normalized"
+    },
+    {
+      "path": "results/protocols/mh_summary.json",
+      "source": "local-archive/mh_external_main_latest.zip::mh_external_main_20261125_155211_3527689_obsfix_rgbfix/summary.json",
+      "source_sha256": "7dcc45ec56be1a06b12a7281332a3f55de0e8f7a2ea8a87ba163be749aa16c6c",
+      "exported_sha256": "ba8120c95760b686f3efb92690336b3b072a47423a20a544ec62ae7588b4e170",
+      "transformation": "local path redaction; trailing newline normalized"
+    },
+    {
+      "archive": "mh_external_main_latest.zip",
+      "archive_sha256": "2c18589651858e5773cb1e439cfe9c158e92b00317686e0e768657911cfe5b05",
+      "export": "results/tables/mh_episodes.csv",
+      "exported_episodes": 4200,
+      "transformation": "selected non-identifying main episode fields; smoke excluded"
+    }
+  ]
+}

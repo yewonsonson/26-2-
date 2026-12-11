@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "scope": "synthetic CPU fixtures only",
+  "server_executed": false,
+  "cuda_tested": false,
+  "simulator_tested": false,
+  "real_model_training_tested": false,
+  "research_performance_produced": false,
+  "checks": [
+    "source pixels/actions/state preservation",
+    "train/valid and replica layout",
+    "matched configurations",
+    "validation smoke gate",
+    "finite losses and checkpoint weights",
+    "two allowed optimizer runtime fields",
+    "completed-run skipping",
+    "failed-run no-overwrite",
+    "tamper detection",
+    "ZIP collection",
+    "deterministic external lighting XML rule and preserved nonlighting properties"
+  ],
+  "generated_utc": "2026-11-20T10:41:46.786840+00:00"
+}

@@ -1,0 +1,82 @@
+{
+  "status": "verified_compatibility_only",
+  "source_archive": "<LOCAL_SOURCE_PATH>",
+  "source_sha256": "9c3a0df88a8867d39f58989b277b1eb5912e76fdcca4c4ebb12964c39467b797",
+  "checkpoint_sha256": "e575642141d7df9ae9ab0b02b01d13e98c86e84d5d78817a7ad5e4b6286b9788",
+  "script_sha256": {
+    "probe_external_lighting.py": "ee04dfe795c83dccb9a209611806d287eea41bdc573bac658e312a7138b5526f",
+    "external_lighting_rules.py": "8aca88143ce09456a843077d390e548a3c9b699534a62824a5da0d853f5c22ee"
+  },
+  "elapsed_seconds": 8.279074,
+  "cases": 2,
+  "conditions": 2,
+  "policy_forward_and_step_checks": 4,
+  "stats": [
+    {
+      "case": "demo_0",
+      "native_rgb_mean": 217.31164965986395,
+      "lighting_rgb_mean": 198.4287603930461,
+      "rgb_mean_relative_drop_percent": 8.689312927481485,
+      "rgb_mean_absolute_difference": 18.882889266817838,
+      "changed_pixels": 7045,
+      "total_pixels": 7056,
+      "changed_pixel_percent": 99.84410430839003,
+      "native_channel_means": [
+        220.1454081632653,
+        218.0967970521542,
+        213.69274376417235
+      ],
+      "lighting_channel_means": [
+        204.20691609977325,
+        213.0891439909297,
+        177.99022108843536
+      ],
+      "difference_from_pixel08_mae": 25.028013983371125,
+      "initial_action_max_abs_difference": 0.023145288228988647,
+      "initial_action_l2_difference": 0.02514747412253674,
+      "initial_action_change_is_not_expert_mse": true
+    },
+    {
+      "case": "demo_1",
+      "native_rgb_mean": 217.28047052154196,
+      "lighting_rgb_mean": 190.3692365835223,
+      "rgb_mean_relative_drop_percent": 12.38548217123433,
+      "rgb_mean_absolute_difference": 27.169737339380198,
+      "changed_pixels": 7045,
+      "total_pixels": 7056,
+      "changed_pixel_percent": 99.84410430839003,
+      "native_channel_means": [
+        220.15745464852608,
+        218.03812358276645,
+        213.64583333333334
+      ],
+      "lighting_channel_means": [
+        220.5452097505669,
+        165.02054988662132,
+        185.54195011337868
+      ],
+      "difference_from_pixel08_mae": 23.331679894179896,
+      "initial_action_max_abs_difference": 0.08068042993545532,
+      "initial_action_l2_difference": 0.12469268386772385,
+      "initial_action_change_is_not_expert_mse": true
+    }
+  ],
+  "independently_recomputed": [
+    "All four PNG shapes/dtypes/content hashes",
+    "RGB means/differences/changed pixel counts",
+    "Lighting RGB random draws",
+    "Initial action differences"
+  ],
+  "server_reported_and_guarded_by_archived_code": [
+    "Physical state restoration errors all zero",
+    "Non-image robot observations exactly equal",
+    "Finite one-step inference and simulator execution"
+  ],
+  "not_proven": [
+    "Task success or comparative performance",
+    "Full 400-step stability",
+    "Independent final holdout evaluation",
+    "Full external benchmark reproduction",
+    "Time-varying lighting robustness"
+  ]
+}

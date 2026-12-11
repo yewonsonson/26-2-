@@ -1,0 +1,45 @@
+{
+  "package": "common_validation_20261120_precision_fix",
+  "files": {
+    "check_common_validation_cpu.py": {
+      "bytes": 7706,
+      "sha256": "b428abb10f2f30cf247f02c912293859176d6e125a5069d229ca974c4f0aeb1f"
+    },
+    "check_precision_fix_cpu.py": {
+      "bytes": 2830,
+      "sha256": "f8cd2ccb5dc17263deaf76875fc52b1f09d7d1bc7599449b47a6bef540d01e63"
+    },
+    "cpu_validation.json": {
+      "bytes": 822,
+      "sha256": "dbaa2228619967d51ad287a0a7a72e252e254b3443f82728d33f08a5c546bb91"
+    },
+    "evaluate_common_validation.py": {
+      "bytes": 23193,
+      "sha256": "819d59de2e17e466a11d4a99a3e547e8742f3937a1d6a0349299729b648d297d"
+    },
+    "legacy_evaluator_before_precision_fix.py.source.txt": {
+      "bytes": 22084,
+      "sha256": "5a41afc07d5547e29c084b377a824dbed898742913a6c3bed9f1abf5fe1cd724"
+    },
+    "model_registry.json": {
+      "bytes": 179041,
+      "sha256": "a6c311277f43f25fbf952fd6602267e8417472a27b12cacdd0244637f57fa51a"
+    },
+    "README.md": {
+      "bytes": 4640,
+      "sha256": "00785b35311cbe0fbc72f3a96f8f94d3a2d96f1baf74c6286dce865d39f618b7"
+    },
+    "repair_precision_plan.py": {
+      "bytes": 6227,
+      "sha256": "d18988a964d7d4773efef384a12190e7d5737c84a843ed563efba74fe3aa0a11"
+    },
+    "run_common_validation.sh": {
+      "bytes": 398,
+      "sha256": "be66318f0583f374ed566781edb88e9edff94048655d855d3d49179b1a67a1c5"
+    },
+    "verify_package.py": {
+      "bytes": 444,
+      "sha256": "2e60ae5d82d170f10d500d851a89c0196067d33a4754ddd0ed1cb2679ca4d1a5"
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "source_zip": "<LOCAL_SOURCE_PATH>",
+  "source_sha256": "82278bda64fedef67652888bdbed9c5fe7a1f4d6b46a343d0f032e4773f02adf",
+  "status": "completed",
+  "models": 3,
+  "train_epoch_records": 150,
+  "validation_epoch_records": 150,
+  "total_updates": 15000,
+  "dataset_demo_counts": {
+    "brightening": 270,
+    "darkening": 270
+  },
+  "dataset_frame_counts": {
+    "brightening": 12972,
+    "darkening": 12948
+  },
+  "coefficient_distribution": {
+    "mean": 0.8999032378196716,
+    "std": 0.044004347175359726,
+    "min": 0.8000257611274719,
+    "max": 0.999943733215332,
+    "count": 25920
+  },
+  "adjacent_coefficient_change": 0.0037251206553762027,
+  "main_learning_settings_match_existing_shuffled": true,
+  "runs": [
+    {
+      "seed": 1,
+      "train_first": 0.10220782127231359,
+      "train_final": 0.00652446796419099,
+      "validation_first": 0.04573576264083386,
+      "validation_final": 0.0505194122903049,
+      "validation_last10": 0.043410693984478714,
+      "seconds": 163.248266,
+      "checkpoint": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/training/brightness_mixed_20261111_175138_22321_mixed_seed1/20261111175800/models/model_epoch_50.pth",
+      "checkpoint_sha256": "7156f7d67e3b0c9c403428d9c67e5991ddcdb9ebd9539453333032774e311dd4"
+    },
+    {
+      "seed": 2,
+      "train_first": 0.10872852101922036,
+      "train_final": 0.0075640834076330064,
+      "validation_first": 0.06494838036596776,
+      "validation_final": 0.04952147118747234,
+      "validation_last10": 0.04026859637815505,
+      "seconds": 167.646177,
+      "checkpoint": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/training/brightness_mixed_20261111_175138_22321_mixed_seed2/20261111180109/models/model_epoch_50.pth",
+      "checkpoint_sha256": "b902f09d8bbb22a73c05d037b8423b473cbf9ae42adc247e70d575465ab547f1"
+    },
+    {
+      "seed": 3,
+      "train_first": 0.10210904756560922,
+      "train_final": 0.006615184019319713,
+      "validation_first": 0.04078245181590319,
+      "validation_final": 0.06919484720565379,
+      "validation_last10": 0.06848907261621207,
+      "seconds": 166.330693,
+      "checkpoint": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/training/brightness_mixed_20261111_175138_22321_mixed_seed3/20261111180828/models/model_epoch_50.pth",
+      "checkpoint_sha256": "fb224afb3a6e17d46481c2e06e7b7751766c9c54c0cef7f79d8ba6285fb15d62"
+    }
+  ],
+  "comparison": {
+    "shuffled": {
+      "mean": 0.04337546775738398,
+      "sample_sd": 0.0012487471879595183,
+      "seed_values": [
+        0.04375255974009633,
+        0.04439221043139696,
+        0.04198163310065865
+      ]
+    },
+    "brightening": {
+      "mean": 0.06943471245467663,
+      "sample_sd": 0.008152049661878455,
+      "seed_values": [
+        0.0697563610970974,
+        0.061126598995178937,
+        0.07742117727175354
+      ]
+    },
+    "darkening": {
+      "mean": 0.22302279906968275,
+      "sample_sd": 0.029222835242314622,
+      "seed_values": [
+        0.220416047424078,
+        0.25346168130636215,
+        0.19519066847860814
+      ]
+    },
+    "mixed_direction": {
+      "mean": 0.05641191022781034,
+      "sample_sd": 0.011081587428966063,
+      "seed_values": [
+        0.0505194122903049,
+        0.04952147118747234,
+        0.06919484720565379
+      ]
+    }
+  },
+  "validation_last10_mean": 0.05072278765961528,
+  "policy_success_evaluated": false,
+  "audit_scope": "Local manifest, mapping, config/log hashes and logged configs verified. Actual HDF5/weights absent; collector records server-side checkpoint verification."
+}

@@ -1,0 +1,207 @@
+{
+  "report_date": "2026-11-10",
+  "source_zip": "<LOCAL_SOURCE_PATH>",
+  "source_zip_sha256": "617b6eedea789b4405ac470f326667d8acbe19c447b0d8abd26ce7faff58e45c",
+  "log_count": 9,
+  "train_epoch_records": 450,
+  "validation_epoch_records": 450,
+  "total_updates": 45000,
+  "audit_scope": "Local ZIP integrity, configs and log hashes independently checked. Model weights/HDF5 absent; server collector reports checkpoint hash checks.",
+  "completed_runs": [
+    {
+      "mode": "shuffled",
+      "seed": 1,
+      "updates": 5000,
+      "train_first": 0.10222685081884265,
+      "train_final": 0.005613396498374641,
+      "validation_first": 0.10909433979541064,
+      "validation_final": 0.04375255974009633,
+      "validation_last10": 0.04152743089012802,
+      "validation_min_epoch": 30,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_shuffled_seed1/20261110154848/models/model_epoch_50.pth",
+      "checkpoint_sha256": "e575642141d7df9ae9ab0b02b01d13e98c86e84d5d78817a7ad5e4b6286b9788"
+    },
+    {
+      "mode": "brightening",
+      "seed": 1,
+      "updates": 5000,
+      "train_first": 0.09566387724131346,
+      "train_final": 0.01373633481329307,
+      "validation_first": 0.27070106789469717,
+      "validation_final": 0.0697563610970974,
+      "validation_last10": 0.06246907558757812,
+      "validation_min_epoch": 40,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_brightening_seed1/20261110155123/models/model_epoch_50.pth",
+      "checkpoint_sha256": "031bbf346fc95ae82379310932d7f45f6d33335c354da65718ac0f9f13eb4f99"
+    },
+    {
+      "mode": "darkening",
+      "seed": 1,
+      "updates": 5000,
+      "train_first": 0.09237689765170216,
+      "train_final": 0.011247669425792993,
+      "validation_first": 0.24644962567836046,
+      "validation_final": 0.220416047424078,
+      "validation_last10": 0.22586269568651915,
+      "validation_min_epoch": 47,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_darkening_seed1/20261110155404/models/model_epoch_50.pth",
+      "checkpoint_sha256": "cdabb7f5a8f7f539dee4920e4e99bb4a5d8be8b070d0c72a1f384f0edfd7df92"
+    },
+    {
+      "mode": "brightening",
+      "seed": 2,
+      "updates": 5000,
+      "train_first": 0.10271825194358826,
+      "train_final": 0.007344957564491779,
+      "validation_first": 0.45016044974327085,
+      "validation_final": 0.061126598995178937,
+      "validation_last10": 0.08220339299179613,
+      "validation_min_epoch": 31,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_brightening_seed2/20261110233045/models/model_epoch_50.pth",
+      "checkpoint_sha256": "9b95fbc6c2e96a82b8927e336f77f96d9e49cb12ed8aebf7d27394d5207f2392"
+    },
+    {
+      "mode": "darkening",
+      "seed": 2,
+      "updates": 5000,
+      "train_first": 0.09597145576030015,
+      "train_final": 0.005782884550280869,
+      "validation_first": 0.2457214668393135,
+      "validation_final": 0.25346168130636215,
+      "validation_last10": 0.2356906984373927,
+      "validation_min_epoch": 42,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_darkening_seed2/20261110233329/models/model_epoch_50.pth",
+      "checkpoint_sha256": "ca319b8a41598c07525d58447e8de3c0bc20d3bc974b0c867491fc76790194a4"
+    },
+    {
+      "mode": "shuffled",
+      "seed": 2,
+      "updates": 5000,
+      "train_first": 0.10699783282354475,
+      "train_final": 0.00931068783858791,
+      "validation_first": 0.06056871060281992,
+      "validation_final": 0.04439221043139696,
+      "validation_last10": 0.03234378717839718,
+      "validation_min_epoch": 44,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_shuffled_seed2/20261110233606/models/model_epoch_50.pth",
+      "checkpoint_sha256": "c846fa210d50db6e96cd11e450c7ae956c703f49583af910d4c9318e71695903"
+    },
+    {
+      "mode": "darkening",
+      "seed": 3,
+      "updates": 5000,
+      "train_first": 0.08962327460758387,
+      "train_final": 0.009531950638629496,
+      "validation_first": 0.33415557742118834,
+      "validation_final": 0.19519066847860814,
+      "validation_last10": 0.23658044137060644,
+      "validation_min_epoch": 26,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_darkening_seed3/20261110233853/models/model_epoch_50.pth",
+      "checkpoint_sha256": "6e158c6dc771fca08462d384a03dc2e314392cc1c6dfb1789fa4a72fd3f3470a"
+    },
+    {
+      "mode": "shuffled",
+      "seed": 3,
+      "updates": 5000,
+      "train_first": 0.10333604937419295,
+      "train_final": 0.005746553970966488,
+      "validation_first": 0.08095115907490254,
+      "validation_final": 0.04198163310065865,
+      "validation_last10": 0.04625256860163063,
+      "validation_min_epoch": 7,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_shuffled_seed3/20261110234137/models/model_epoch_50.pth",
+      "checkpoint_sha256": "44c65bf3eb3a9d9c2707a12c3ead0955ff90da46fe0cc58069fa92e6f81daf76"
+    },
+    {
+      "mode": "brightening",
+      "seed": 3,
+      "updates": 5000,
+      "train_first": 0.0933029012195766,
+      "train_final": 0.007211901773698628,
+      "validation_first": 0.4235809251666069,
+      "validation_final": 0.07742117727175354,
+      "validation_last10": 0.07301744122989476,
+      "validation_min_epoch": 27,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_brightening_seed3/20261110234425/models/model_epoch_50.pth",
+      "checkpoint_sha256": "0743bbf3f7806d4a8c44d945befb5336975ed4dcde390be4b18a5a62b11a36af"
+    }
+  ],
+  "groups": {
+    "shuffled": {
+      "train_final_mean": 0.00689021276930968,
+      "validation_final_mean": 0.04337546775738398,
+      "validation_final_sample_sd": 0.0012487471879595183,
+      "validation_last10_mean": 0.04004126222338528,
+      "mean_abs_coefficient_step": 0.05033140920507711
+    },
+    "brightening": {
+      "train_final_mean": 0.00943106471716116,
+      "validation_final_mean": 0.06943471245467663,
+      "validation_final_sample_sd": 0.008152049661878455,
+      "validation_last10_mean": 0.07256330326975634,
+      "mean_abs_coefficient_step": 0.0037251206503764902
+    },
+    "darkening": {
+      "train_final_mean": 0.00885416820490112,
+      "validation_final_mean": 0.22302279906968275,
+      "validation_final_sample_sd": 0.029222835242314622,
+      "validation_last10_mean": 0.23271127849817277,
+      "mean_abs_coefficient_step": 0.0037251206503764902
+    }
+  },
+  "training_intervals": [
+    {
+      "seed": 1,
+      "seconds": 482.617431,
+      "start_kst": "2026-11-10 15:48:46",
+      "finish_kst": "2026-11-10 15:56:49"
+    },
+    {
+      "seed": 2,
+      "seconds": 478.564517,
+      "start_kst": "2026-11-10 23:30:44",
+      "finish_kst": "2026-11-10 23:38:42"
+    },
+    {
+      "seed": 3,
+      "seconds": 501.676164,
+      "start_kst": "2026-11-10 23:38:52",
+      "finish_kst": "2026-11-10 23:47:13"
+    }
+  ],
+  "total_training_interval_seconds": 1462.8581120000001,
+  "distribution": {
+    "type": "rejection-sampled truncated normal, float32 coefficients",
+    "pre_truncation_mu": 0.9,
+    "pre_truncation_sigma": 0.05,
+    "lower": 0.8,
+    "upper": 1.0
+  },
+  "empirical_coefficients": {
+    "shuffled": {
+      "mean": 0.8999031782150269,
+      "std": 0.04400434345006943,
+      "min": 0.8000257611274719,
+      "max": 0.999943733215332,
+      "count": 25920
+    },
+    "brightening": {
+      "mean": 0.8999032378196716,
+      "std": 0.044004347175359726,
+      "min": 0.8000257611274719,
+      "max": 0.999943733215332,
+      "count": 25920
+    },
+    "darkening": {
+      "mean": 0.8999031782150269,
+      "std": 0.044004347175359726,
+      "min": 0.8000257611274719,
+      "max": 0.999943733215332,
+      "count": 25920
+    }
+  },
+  "conditions_match_except_treatment_name_data_path_and_seed": true,
+  "validation_batches_per_epoch": 10,
+  "batch_size": 8,
+  "policy_success_evaluated": false
+}

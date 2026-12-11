@@ -1,0 +1,5649 @@
+{
+  "status": "model_identity_registry_not_performance_results",
+  "created_date_kst": "2026-11-20",
+  "models": [
+    {
+      "model_id": "noaug_seed1",
+      "condition": "noaug",
+      "seed": 1,
+      "checkpoint": "/path/to/research-project/data/matched_noaug_20261120_194343_73248/training/matched_noaug_20261120_194343_73248_noaug_seed1/20261120194522/models/model_epoch_50.pth",
+      "checkpoint_sha256": "a3c1e34b323799605e83fa33baae28869cedf286bced8eec8b2b0351f77a480d",
+      "config": "/path/to/research-project/data/matched_noaug_20261120_194343_73248/noaug_seed1.json",
+      "config_sha256": "1cc83d50ca82e5e387a0ac6055a20b09f542e8f6d9feca1af47b32f5aea56b6b",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "matched_noaug_20261120_194343_73248_noaug_seed1",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/matched_noaug_20261120_194343_73248/noaug.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/matched_noaug_20261120_194343_73248/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 1,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/matched_noaug_20261120_194343_73248/logs/main_noaug_seed1.log",
+      "training_log_sha256": "654969fc213d88535f973bf520aac5448adeef4709fb3af7b4e3c70034cd27de",
+      "logged_epoch50_validation_mse": 0.04537234017625451
+    },
+    {
+      "model_id": "noaug_seed2",
+      "condition": "noaug",
+      "seed": 2,
+      "checkpoint": "/path/to/research-project/data/matched_noaug_20261120_194343_73248/training/matched_noaug_20261120_194343_73248_noaug_seed2/20261120194801/models/model_epoch_50.pth",
+      "checkpoint_sha256": "f0a93e7306c5d48b4455d30aeef07baf9633c93b2f12e491d279f87ef2d68c39",
+      "config": "/path/to/research-project/data/matched_noaug_20261120_194343_73248/noaug_seed2.json",
+      "config_sha256": "955f66c8e181f4e7cf25f35621cb25058cff156c63e2afc15332fa76fe92441c",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "matched_noaug_20261120_194343_73248_noaug_seed2",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/matched_noaug_20261120_194343_73248/noaug.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/matched_noaug_20261120_194343_73248/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 2,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/matched_noaug_20261120_194343_73248/logs/main_noaug_seed2.log",
+      "training_log_sha256": "722d703cebcb43d449f42f904df2a1748f5044b767d5465344bb9cb34fd27de9",
+      "logged_epoch50_validation_mse": 0.04114835131913423
+    },
+    {
+      "model_id": "noaug_seed3",
+      "condition": "noaug",
+      "seed": 3,
+      "checkpoint": "/path/to/research-project/data/matched_noaug_20261120_194343_73248/training/matched_noaug_20261120_194343_73248_noaug_seed3/20261120195046/models/model_epoch_50.pth",
+      "checkpoint_sha256": "5dd99410afce1da3a29d73354e61d0d6ed0e53332fa221462910303726a57494",
+      "config": "/path/to/research-project/data/matched_noaug_20261120_194343_73248/noaug_seed3.json",
+      "config_sha256": "8f8fbc9991cdadc04dd8cf7e94815ca84dd420b03c59b3e52699c089d3639dea",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "matched_noaug_20261120_194343_73248_noaug_seed3",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/matched_noaug_20261120_194343_73248/noaug.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/matched_noaug_20261120_194343_73248/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 3,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/matched_noaug_20261120_194343_73248/logs/main_noaug_seed3.log",
+      "training_log_sha256": "89b88aa0ea3f0abb75db5fb46107bed7adc02485601dde64bdaf431626d3b177",
+      "logged_epoch50_validation_mse": 0.05845073908567429
+    },
+    {
+      "model_id": "shuffled_seed1",
+      "condition": "shuffled",
+      "seed": 1,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_shuffled_seed1/20261110154848/models/model_epoch_50.pth",
+      "checkpoint_sha256": "e575642141d7df9ae9ab0b02b01d13e98c86e84d5d78817a7ad5e4b6286b9788",
+      "config": "/path/to/research-project/data/brightness_order_20261110_153533_961/shuffled_seed1.json",
+      "config_sha256": "d954f5bf3312a6031a4c50427c6f22940a4dfe58cd096ba172d02d9adae2ed58",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_order_20261110_153533_961_shuffled_seed1",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_order_20261110_153533_961/shuffled.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_order_20261110_153533_961/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 1,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_order_20261110_153533_961/logs/main_shuffled_seed1.log",
+      "training_log_sha256": "a00672b11c90708d526776c7696e1a2329a4ec0be378740cccf969f546d66e6b",
+      "logged_epoch50_validation_mse": 0.04375255974009633
+    },
+    {
+      "model_id": "shuffled_seed2",
+      "condition": "shuffled",
+      "seed": 2,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_shuffled_seed2/20261110233606/models/model_epoch_50.pth",
+      "checkpoint_sha256": "c846fa210d50db6e96cd11e450c7ae956c703f49583af910d4c9318e71695903",
+      "config": "/path/to/research-project/data/brightness_order_20261110_153533_961/shuffled_seed2.json",
+      "config_sha256": "bd6b99128b18c554b1d06d5f37b77930711983a6b25d60e7cadcfaa6af44ca8d",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_order_20261110_153533_961_shuffled_seed2",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_order_20261110_153533_961/shuffled.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_order_20261110_153533_961/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 2,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_order_20261110_153533_961/logs/main_shuffled_seed2.log",
+      "training_log_sha256": "11b7e3e277702d7dd42f9acab7158b99a2d8eea2e50aa55ae485ff7d45098bc4",
+      "logged_epoch50_validation_mse": 0.04439221043139696
+    },
+    {
+      "model_id": "shuffled_seed3",
+      "condition": "shuffled",
+      "seed": 3,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_shuffled_seed3/20261110234137/models/model_epoch_50.pth",
+      "checkpoint_sha256": "44c65bf3eb3a9d9c2707a12c3ead0955ff90da46fe0cc58069fa92e6f81daf76",
+      "config": "/path/to/research-project/data/brightness_order_20261110_153533_961/shuffled_seed3.json",
+      "config_sha256": "f827337df55bee163018155c03ca105182264511489fbfbe6a1039366f638c04",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_order_20261110_153533_961_shuffled_seed3",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_order_20261110_153533_961/shuffled.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_order_20261110_153533_961/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 3,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_order_20261110_153533_961/logs/main_shuffled_seed3.log",
+      "training_log_sha256": "7058a8a66a402439979825b81574f760058b7aa8ce1473f339b25ffc8211316d",
+      "logged_epoch50_validation_mse": 0.04198163310065865
+    },
+    {
+      "model_id": "brightening_seed1",
+      "condition": "brightening",
+      "seed": 1,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_brightening_seed1/20261110155123/models/model_epoch_50.pth",
+      "checkpoint_sha256": "031bbf346fc95ae82379310932d7f45f6d33335c354da65718ac0f9f13eb4f99",
+      "config": "/path/to/research-project/data/brightness_order_20261110_153533_961/brightening_seed1.json",
+      "config_sha256": "9f53ec139c708ef25ef52fec8caddd0ea6d0344ddfe71284a9791c270e92b841",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_order_20261110_153533_961_brightening_seed1",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_order_20261110_153533_961/brightening.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_order_20261110_153533_961/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 1,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_order_20261110_153533_961/logs/main_brightening_seed1.log",
+      "training_log_sha256": "946ad122800e85f152c43c5671740ea344f7eda7352ed724e3888cf0ec92161b",
+      "logged_epoch50_validation_mse": 0.0697563610970974
+    },
+    {
+      "model_id": "brightening_seed2",
+      "condition": "brightening",
+      "seed": 2,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_brightening_seed2/20261110233045/models/model_epoch_50.pth",
+      "checkpoint_sha256": "9b95fbc6c2e96a82b8927e336f77f96d9e49cb12ed8aebf7d27394d5207f2392",
+      "config": "/path/to/research-project/data/brightness_order_20261110_153533_961/brightening_seed2.json",
+      "config_sha256": "bd2c627109f1b2524e4554b4d58ebbe45085c9e3fa4b702fe75d0b6fddd02fff",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_order_20261110_153533_961_brightening_seed2",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_order_20261110_153533_961/brightening.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_order_20261110_153533_961/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 2,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_order_20261110_153533_961/logs/main_brightening_seed2.log",
+      "training_log_sha256": "b2b0232993ddc4029da130f10cc475b071f9f518302a00685e5f79548a7a9cdd",
+      "logged_epoch50_validation_mse": 0.061126598995178937
+    },
+    {
+      "model_id": "brightening_seed3",
+      "condition": "brightening",
+      "seed": 3,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_brightening_seed3/20261110234425/models/model_epoch_50.pth",
+      "checkpoint_sha256": "0743bbf3f7806d4a8c44d945befb5336975ed4dcde390be4b18a5a62b11a36af",
+      "config": "/path/to/research-project/data/brightness_order_20261110_153533_961/brightening_seed3.json",
+      "config_sha256": "36a17234048e1a635a07a29ff92cc1b7db4a763ea1500094125f47fcbc429310",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_order_20261110_153533_961_brightening_seed3",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_order_20261110_153533_961/brightening.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_order_20261110_153533_961/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 3,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_order_20261110_153533_961/logs/main_brightening_seed3.log",
+      "training_log_sha256": "c05329adb93f5d536d4cee7eb96e3acbd3e4a08a27c92df7657e9319b865ab83",
+      "logged_epoch50_validation_mse": 0.07742117727175354
+    },
+    {
+      "model_id": "darkening_seed1",
+      "condition": "darkening",
+      "seed": 1,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_darkening_seed1/20261110155404/models/model_epoch_50.pth",
+      "checkpoint_sha256": "cdabb7f5a8f7f539dee4920e4e99bb4a5d8be8b070d0c72a1f384f0edfd7df92",
+      "config": "/path/to/research-project/data/brightness_order_20261110_153533_961/darkening_seed1.json",
+      "config_sha256": "f74eec7702156e09945619f0ae4a783f65cca751540127d0b2e6934c4450429b",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_order_20261110_153533_961_darkening_seed1",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_order_20261110_153533_961/darkening.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_order_20261110_153533_961/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 1,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_order_20261110_153533_961/logs/main_darkening_seed1.log",
+      "training_log_sha256": "08d4538167e5bf3f1541435729f7d697fba7b875a39ebd68b8eecebf757d7927",
+      "logged_epoch50_validation_mse": 0.220416047424078
+    },
+    {
+      "model_id": "darkening_seed2",
+      "condition": "darkening",
+      "seed": 2,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_darkening_seed2/20261110233329/models/model_epoch_50.pth",
+      "checkpoint_sha256": "ca319b8a41598c07525d58447e8de3c0bc20d3bc974b0c867491fc76790194a4",
+      "config": "/path/to/research-project/data/brightness_order_20261110_153533_961/darkening_seed2.json",
+      "config_sha256": "c0e1f7d1d7a55ab435b8f076eaa45d59d1656bf9623f84baca019f16631848da",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_order_20261110_153533_961_darkening_seed2",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_order_20261110_153533_961/darkening.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_order_20261110_153533_961/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 2,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_order_20261110_153533_961/logs/main_darkening_seed2.log",
+      "training_log_sha256": "99e31071ac805ad3c809b2a8b4643df6745b49e163a0b5fcc0530629743f9dc9",
+      "logged_epoch50_validation_mse": 0.25346168130636215
+    },
+    {
+      "model_id": "darkening_seed3",
+      "condition": "darkening",
+      "seed": 3,
+      "checkpoint": "/path/to/research-project/data/brightness_order_20261110_153533_961/training/brightness_order_20261110_153533_961_darkening_seed3/20261110233853/models/model_epoch_50.pth",
+      "checkpoint_sha256": "6e158c6dc771fca08462d384a03dc2e314392cc1c6dfb1789fa4a72fd3f3470a",
+      "config": "/path/to/research-project/data/brightness_order_20261110_153533_961/darkening_seed3.json",
+      "config_sha256": "65b515b369c485eaebbebb4f45fa1cab0e5846c7cf3b33b43941442bc0e6d735",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_order_20261110_153533_961_darkening_seed3",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_order_20261110_153533_961/darkening.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_order_20261110_153533_961/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 3,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_order_20261110_153533_961/logs/main_darkening_seed3.log",
+      "training_log_sha256": "11cf1a76fb79e771036bc376b0bd354e1d2e1e9b00bbb75158b52aa326b7011a",
+      "logged_epoch50_validation_mse": 0.19519066847860814
+    },
+    {
+      "model_id": "mixed_seed1",
+      "condition": "mixed",
+      "seed": 1,
+      "checkpoint": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/training/brightness_mixed_20261111_175138_22321_mixed_seed1/20261111175800/models/model_epoch_50.pth",
+      "checkpoint_sha256": "7156f7d67e3b0c9c403428d9c67e5991ddcdb9ebd9539453333032774e311dd4",
+      "config": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/mixed_seed1.json",
+      "config_sha256": "291d693c93fb8bdc88ef450a89008e3916eec72feab103957d636cc8a33f14d4",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_mixed_20261111_175138_22321_mixed_seed1",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/mixed_direction.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 1,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/logs/main_mixed_seed1.log",
+      "training_log_sha256": "906858eb03f81ea17a8c2d847453f89c7ea2248fcfa209acaa3dc7ef1062c2f0",
+      "logged_epoch50_validation_mse": 0.0505194122903049
+    },
+    {
+      "model_id": "mixed_seed2",
+      "condition": "mixed",
+      "seed": 2,
+      "checkpoint": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/training/brightness_mixed_20261111_175138_22321_mixed_seed2/20261111180109/models/model_epoch_50.pth",
+      "checkpoint_sha256": "b902f09d8bbb22a73c05d037b8423b473cbf9ae42adc247e70d575465ab547f1",
+      "config": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/mixed_seed2.json",
+      "config_sha256": "7b2ab9dde0a914433f94981e3deea75d2a7169b4a50b2aac9fa1f4103efa7469",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_mixed_20261111_175138_22321_mixed_seed2",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/mixed_direction.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 2,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/logs/main_mixed_seed2.log",
+      "training_log_sha256": "a160281d2265602904225ebc056707596c9ae21345a76cb531a10b4291ba33f3",
+      "logged_epoch50_validation_mse": 0.04952147118747234
+    },
+    {
+      "model_id": "mixed_seed3",
+      "condition": "mixed",
+      "seed": 3,
+      "checkpoint": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/training/brightness_mixed_20261111_175138_22321_mixed_seed3/20261111180828/models/model_epoch_50.pth",
+      "checkpoint_sha256": "fb224afb3a6e17d46481c2e06e7b7751766c9c54c0cef7f79d8ba6285fb15d62",
+      "config": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/mixed_seed3.json",
+      "config_sha256": "33f0c029c48bd8ab07372319cf165f4e24802e74cd88f7f524a3a5d190f4bbec",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_mixed_20261111_175138_22321_mixed_seed3",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/mixed_direction.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 3,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_mixed_20261111_175138_22321/logs/main_mixed_seed3.log",
+      "training_log_sha256": "b33dd109571e679934506ee722c0413e3b3765d8f18ac9ea775b39dae0f2fac0",
+      "logged_epoch50_validation_mse": 0.06919484720565379
+    },
+    {
+      "model_id": "sigma002_seed1",
+      "condition": "sigma002",
+      "seed": 1,
+      "checkpoint": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/training/brightness_variance_20261118_003541_15831_sigma002_seed1/20261118005035/models/model_epoch_50.pth",
+      "checkpoint_sha256": "b31c002e2725b32085091337df4f9aad3f93ff68d1ab8b93b1b8e1532fb4b434",
+      "config": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/sigma002_seed1.json",
+      "config_sha256": "7da3543ac5b00c95d933110f4d2aa48a059cda76f8bfa8fc134bc22a09960b5d",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_variance_20261118_003541_15831_sigma002_seed1",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/sigma002.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 1,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/logs/main_sigma002_seed1.log",
+      "training_log_sha256": "25b4948f9bba2e52b2167d8ab2bb52f6b5f6016304d0c8b9cd6cc04c2117bef2",
+      "logged_epoch50_validation_mse": 0.05344511084258556
+    },
+    {
+      "model_id": "sigma002_seed2",
+      "condition": "sigma002",
+      "seed": 2,
+      "checkpoint": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/training/brightness_variance_20261118_003541_15831_sigma002_seed2/20261118101251/models/model_epoch_50.pth",
+      "checkpoint_sha256": "7c372a430ccb11b14ae3603f0b782cec66f2a4d78d9fb7a155e2868bad7c026b",
+      "config": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/sigma002_seed2.json",
+      "config_sha256": "e08c8b7bd7f47c6da20cc87619da1230f48508badbaa0229fb825fba6c9d0cab",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_variance_20261118_003541_15831_sigma002_seed2",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/sigma002.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 2,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/logs/main_sigma002_seed2.log",
+      "training_log_sha256": "a6f2ade636b9b7ece2a71571bd6c849fdb0f44af20b6a74e15192c9d0746c20a",
+      "logged_epoch50_validation_mse": 0.04461445715278387
+    },
+    {
+      "model_id": "sigma002_seed3",
+      "condition": "sigma002",
+      "seed": 3,
+      "checkpoint": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/training/brightness_variance_20261118_003541_15831_sigma002_seed3/20261118101534/models/model_epoch_50.pth",
+      "checkpoint_sha256": "790e8db2b0e81c9ce99bc76e2db03ad99f29bdd0201806248945f7dcda4a4bf5",
+      "config": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/sigma002_seed3.json",
+      "config_sha256": "10716fdec3f9b54af1d1f3ae5e420761cbbbc0d4fb97f3a285baccd25514ffab",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_variance_20261118_003541_15831_sigma002_seed3",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/sigma002.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 3,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/logs/main_sigma002_seed3.log",
+      "training_log_sha256": "7d372ad629c991dfd62a41bf6900bc9372304237bbe9ffa7fd12a9cea348fa57",
+      "logged_epoch50_validation_mse": 0.06614445643499493
+    },
+    {
+      "model_id": "sigma010_seed1",
+      "condition": "sigma010",
+      "seed": 1,
+      "checkpoint": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/training/brightness_variance_20261118_003541_15831_sigma010_seed1/20261118100719/models/model_epoch_50.pth",
+      "checkpoint_sha256": "ed6be1749caf5fd4e30235ca37a8f77780b3d016dbc7bb38feef53074f558aae",
+      "config": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/sigma010_seed1.json",
+      "config_sha256": "dddeedcfab23bcb6eec5644161a985416866f9404f6f4827335c01ecbb79943d",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_variance_20261118_003541_15831_sigma010_seed1",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/sigma010.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 1,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/logs/main_sigma010_seed1.log",
+      "training_log_sha256": "98a4cd4149a1e7487e85ceeec0318f93ccb1d57e6733565c037c3121fc2c6ab6",
+      "logged_epoch50_validation_mse": 0.054512870870530604
+    },
+    {
+      "model_id": "sigma010_seed2",
+      "condition": "sigma010",
+      "seed": 2,
+      "checkpoint": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/training/brightness_variance_20261118_003541_15831_sigma010_seed2/20261118101000/models/model_epoch_50.pth",
+      "checkpoint_sha256": "68c41cf61673afd0af9c9d50b69448adf9427a0abc33c38d3a47bdef7082db2f",
+      "config": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/sigma010_seed2.json",
+      "config_sha256": "59d3c8816221118169686466dbd8c29ae3f82e86b3c1c2c3d1bf16cdc9b77d38",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_variance_20261118_003541_15831_sigma010_seed2",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/sigma010.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 2,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/logs/main_sigma010_seed2.log",
+      "training_log_sha256": "fef60f90beaf3e936012819e55b122a0251bbb3d6177398ea93cc730bf385cbe",
+      "logged_epoch50_validation_mse": 0.07886823806911707
+    },
+    {
+      "model_id": "sigma010_seed3",
+      "condition": "sigma010",
+      "seed": 3,
+      "checkpoint": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/training/brightness_variance_20261118_003541_15831_sigma010_seed3/20261118101815/models/model_epoch_50.pth",
+      "checkpoint_sha256": "439059339a4d9cffdd9ef4b520317cea7f81614ec3ecba26e24abfb2913acad9",
+      "config": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/sigma010_seed3.json",
+      "config_sha256": "1578ec7442783490fefe001b7d0c9cc06cd8ecce0881e62fc8cc2d5cafdad36e",
+      "config_content": {
+        "algo_name": "bc",
+        "experiment": {
+          "name": "brightness_variance_20261118_003541_15831_sigma010_seed3",
+          "validate": true,
+          "logging": {
+            "terminal_output_to_txt": true,
+            "log_tb": true,
+            "log_wandb": false,
+            "wandb_proj_name": "debug"
+          },
+          "save": {
+            "enabled": true,
+            "every_n_seconds": null,
+            "every_n_epochs": 10,
+            "epochs": [
+              50
+            ],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+          },
+          "epoch_every_n_steps": 100,
+          "validation_epoch_every_n_steps": 10,
+          "env": null,
+          "additional_envs": null,
+          "render": false,
+          "render_video": false,
+          "keep_all_videos": false,
+          "video_skip": 5,
+          "rollout": {
+            "enabled": false,
+            "n": 10,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+          },
+          "env_meta_update_dict": {},
+          "ckpt_path": null
+        },
+        "train": {
+          "data": [
+            {
+              "path": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/sigma010.hdf5"
+            }
+          ],
+          "output_dir": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/training",
+          "normalize_weights_by_ds_size": false,
+          "num_data_workers": 0,
+          "hdf5_cache_mode": "all",
+          "hdf5_use_swmr": true,
+          "hdf5_load_next_obs": false,
+          "hdf5_normalize_obs": false,
+          "hdf5_filter_key": "train",
+          "hdf5_validation_filter_key": "valid",
+          "seq_length": 10,
+          "pad_seq_length": true,
+          "frame_stack": 1,
+          "pad_frame_stack": true,
+          "dataset_keys": [
+            "actions",
+            "rewards",
+            "dones"
+          ],
+          "action_keys": [
+            "actions"
+          ],
+          "action_config": {
+            "actions": {
+              "normalization": null
+            }
+          },
+          "goal_mode": null,
+          "cuda": true,
+          "batch_size": 8,
+          "num_epochs": 50,
+          "seed": 3,
+          "max_grad_norm": null
+        },
+        "algo": {
+          "optim_params": {
+            "policy": {
+              "optimizer_type": "adam",
+              "learning_rate": {
+                "initial": 0.0001,
+                "decay_factor": 0.1,
+                "epoch_schedule": [],
+                "scheduler_type": "multistep"
+              },
+              "regularization": {
+                "L2": 0.0
+              }
+            }
+          },
+          "loss": {
+            "l2_weight": 1.0,
+            "l1_weight": 0.0,
+            "cos_weight": 0.0
+          },
+          "actor_layer_dims": [
+            1024,
+            1024
+          ],
+          "gaussian": {
+            "enabled": false,
+            "fixed_std": false,
+            "init_std": 0.1,
+            "min_std": 0.01,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "gmm": {
+            "enabled": false,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+          },
+          "vae": {
+            "enabled": false,
+            "latent_dim": 14,
+            "latent_clip": null,
+            "kl_weight": 1.0,
+            "decoder": {
+              "is_conditioned": true,
+              "reconstruction_sum_across_elements": false
+            },
+            "prior": {
+              "learn": false,
+              "is_conditioned": false,
+              "use_gmm": false,
+              "gmm_num_modes": 10,
+              "gmm_learn_weights": false,
+              "use_categorical": false,
+              "categorical_dim": 10,
+              "categorical_gumbel_softmax_hard": false,
+              "categorical_init_temp": 1.0,
+              "categorical_temp_anneal_step": 0.001,
+              "categorical_min_temp": 0.3
+            },
+            "encoder_layer_dims": [
+              300,
+              400
+            ],
+            "decoder_layer_dims": [
+              300,
+              400
+            ],
+            "prior_layer_dims": [
+              300,
+              400
+            ]
+          },
+          "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 128,
+            "rnn_type": "LSTM",
+            "num_layers": 1,
+            "open_loop": false,
+            "kwargs": {
+              "bidirectional": false
+            }
+          },
+          "transformer": {
+            "enabled": false,
+            "context_length": 10,
+            "embed_dim": 512,
+            "num_layers": 6,
+            "num_heads": 8,
+            "emb_dropout": 0.1,
+            "attn_dropout": 0.1,
+            "block_output_dropout": 0.1,
+            "sinusoidal_embedding": false,
+            "activation": "gelu",
+            "supervise_all_steps": false,
+            "nn_parameter_for_timesteps": true,
+            "pred_future_acs": false
+          }
+        },
+        "observation": {
+          "modalities": {
+            "obs": {
+              "low_dim": [
+                "robot0_eef_pos",
+                "robot0_eef_quat",
+                "robot0_gripper_qpos"
+              ],
+              "rgb": [
+                "agentview_image"
+              ],
+              "depth": [],
+              "scan": []
+            },
+            "goal": {
+              "low_dim": [],
+              "rgb": [],
+              "depth": [],
+              "scan": []
+            }
+          },
+          "encoder": {
+            "low_dim": {
+              "core_class": null,
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "rgb": {
+              "core_class": "VisualCore",
+              "core_kwargs": {
+                "feature_dimension": 64,
+                "backbone_class": "ResNet18Conv",
+                "backbone_kwargs": {
+                  "pretrained": false,
+                  "input_coord_conv": false
+                },
+                "pool_class": "SpatialSoftmax",
+                "pool_kwargs": {
+                  "num_kp": 32
+                }
+              },
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "depth": {
+              "core_class": "VisualCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            },
+            "scan": {
+              "core_class": "ScanCore",
+              "core_kwargs": {},
+              "obs_randomizer_class": null,
+              "obs_randomizer_kwargs": {}
+            }
+          }
+        },
+        "meta": {
+          "hp_base_config_file": null,
+          "hp_keys": [],
+          "hp_values": []
+        }
+      },
+      "training_log": "/path/to/research-project/data/brightness_variance_20261118_003541_15831/logs/main_sigma010_seed3.log",
+      "training_log_sha256": "180da3f705dfc1c0efcb1667962a0465c0763f0e1f6d70270ede6881657cc57c",
+      "logged_epoch50_validation_mse": 0.039593801740556954
+    }
+  ],
+  "source_dataset": "/path/to/research-project/data/lift_ph_rgb_v15.hdf5",
+  "source_sha256": "13b57ca9be5087a0490045f5ae48d6544b9a3f2a6d7db6d3d1beba6f76837e79",
+  "source_train_demos": [
+    "demo_1",
+    "demo_2",
+    "demo_3",
+    "demo_4",
+    "demo_6",
+    "demo_7",
+    "demo_8",
+    "demo_9",
+    "demo_10",
+    "demo_11",
+    "demo_12",
+    "demo_13",
+    "demo_15",
+    "demo_16",
+    "demo_17",
+    "demo_18",
+    "demo_19",
+    "demo_20",
+    "demo_22",
+    "demo_23",
+    "demo_24",
+    "demo_25",
+    "demo_26",
+    "demo_28",
+    "demo_29",
+    "demo_30",
+    "demo_31",
+    "demo_33",
+    "demo_34",
+    "demo_35",
+    "demo_37",
+    "demo_38",
+    "demo_39",
+    "demo_40",
+    "demo_41",
+    "demo_42",
+    "demo_43",
+    "demo_45",
+    "demo_46",
+    "demo_47",
+    "demo_48",
+    "demo_49",
+    "demo_50",
+    "demo_51",
+    "demo_52",
+    "demo_53",
+    "demo_54",
+    "demo_55",
+    "demo_57",
+    "demo_58",
+    "demo_59",
+    "demo_60",
+    "demo_61",
+    "demo_62",
+    "demo_63",
+    "demo_64",
+    "demo_65",
+    "demo_66",
+    "demo_67",
+    "demo_68",
+    "demo_69",
+    "demo_70",
+    "demo_71",
+    "demo_72",
+    "demo_73",
+    "demo_74",
+    "demo_75",
+    "demo_76",
+    "demo_77",
+    "demo_78",
+    "demo_79",
+    "demo_80",
+    "demo_81",
+    "demo_82",
+    "demo_83",
+    "demo_84",
+    "demo_85",
+    "demo_86",
+    "demo_87",
+    "demo_88",
+    "demo_89",
+    "demo_90",
+    "demo_91",
+    "demo_92",
+    "demo_94",
+    "demo_95",
+    "demo_96",
+    "demo_97",
+    "demo_98",
+    "demo_99",
+    "demo_100",
+    "demo_101",
+    "demo_102",
+    "demo_104",
+    "demo_106",
+    "demo_107",
+    "demo_108",
+    "demo_109",
+    "demo_110",
+    "demo_112",
+    "demo_113",
+    "demo_114",
+    "demo_115",
+    "demo_116",
+    "demo_117",
+    "demo_118",
+    "demo_119",
+    "demo_120",
+    "demo_121",
+    "demo_122",
+    "demo_123",
+    "demo_124",
+    "demo_126",
+    "demo_127",
+    "demo_128",
+    "demo_129",
+    "demo_130",
+    "demo_132",
+    "demo_133",
+    "demo_134",
+    "demo_135",
+    "demo_136",
+    "demo_137",
+    "demo_138",
+    "demo_139",
+    "demo_140",
+    "demo_141",
+    "demo_142",
+    "demo_143",
+    "demo_144",
+    "demo_145",
+    "demo_146",
+    "demo_147",
+    "demo_148",
+    "demo_149",
+    "demo_150",
+    "demo_151",
+    "demo_152",
+    "demo_153",
+    "demo_154",
+    "demo_156",
+    "demo_157",
+    "demo_158",
+    "demo_159",
+    "demo_160",
+    "demo_161",
+    "demo_162",
+    "demo_163",
+    "demo_164",
+    "demo_165",
+    "demo_166",
+    "demo_167",
+    "demo_169",
+    "demo_170",
+    "demo_171",
+    "demo_172",
+    "demo_173",
+    "demo_174",
+    "demo_175",
+    "demo_177",
+    "demo_178",
+    "demo_179",
+    "demo_181",
+    "demo_182",
+    "demo_183",
+    "demo_184",
+    "demo_185",
+    "demo_186",
+    "demo_187",
+    "demo_188",
+    "demo_189",
+    "demo_190",
+    "demo_192",
+    "demo_193",
+    "demo_194",
+    "demo_195",
+    "demo_196",
+    "demo_197",
+    "demo_198",
+    "demo_199"
+  ],
+  "source_valid_demos": [
+    "demo_0",
+    "demo_5",
+    "demo_14",
+    "demo_21",
+    "demo_27",
+    "demo_32",
+    "demo_36",
+    "demo_44",
+    "demo_56",
+    "demo_93",
+    "demo_103",
+    "demo_105",
+    "demo_111",
+    "demo_125",
+    "demo_131",
+    "demo_155",
+    "demo_168",
+    "demo_176",
+    "demo_180",
+    "demo_191"
+  ],
+  "source_archives": [
+    {
+      "path": "/local/user\\Downloads\\matched_noaug_training_latest.zip",
+      "sha256": "54d5c19f6498b7bebb0fbb31b5e0fa3f4e6b21c030e93393e23682bc8061cb22"
+    },
+    {
+      "path": "/local/user\\Downloads\\brightness_order_all_seeds_records.zip",
+      "sha256": "617b6eedea789b4405ac470f326667d8acbe19c447b0d8abd26ce7faff58e45c"
+    },
+    {
+      "path": "/local/user\\Downloads\\mixed_direction_training_records_latest.zip",
+      "sha256": "82278bda64fedef67652888bdbed9c5fe7a1f4d6b46a343d0f032e4773f02adf"
+    },
+    {
+      "path": "/local/user\\Downloads\\brightness_variance_main_latest.zip",
+      "sha256": "7beb0f00b97af8a3db4fc4f78829babb4fc2acecae272169eab48c713481a86a"
+    }
+  ],
+  "not_included": "No checkpoint selection from evaluation results; shuffled/sigma005 is one set of three models"
+}

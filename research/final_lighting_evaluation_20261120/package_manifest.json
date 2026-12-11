@@ -1,0 +1,53 @@
+{
+  "package": "final_lighting_evaluation_20261120",
+  "files": {
+    "check_final_lighting_cpu.py": {
+      "bytes": 8084,
+      "sha256": "da2b2161b3b6fcfd6527dac08a4fe94f0c1966cac4000cb8262a10ce42136773"
+    },
+    "common_validation_provenance.json": {
+      "bytes": 311,
+      "sha256": "f1c2df13c3e5c665e6f22f0683bd6758b559c5aa52530ebb1744aec1855aafc6"
+    },
+    "common_validation_runtime.json": {
+      "bytes": 645,
+      "sha256": "31c1ad6e2ee85ad63496886aefd7ad1f171b780e9c298e99139e315851968c6f"
+    },
+    "cpu_validation.json": {
+      "bytes": 767,
+      "sha256": "fe6f0ab901ba7c9e567977ed903fa0f934c2d688d50f8b08e99c2f3054d69d43"
+    },
+    "evaluate_final_lighting.py": {
+      "bytes": 26347,
+      "sha256": "58149600e3ef2248be71e28f61fe30513e3529b801041d4644f681aadb2bea00"
+    },
+    "external_lighting_rules.py": {
+      "bytes": 1513,
+      "sha256": "8aca88143ce09456a843077d390e548a3c9b699534a62824a5da0d853f5c22ee"
+    },
+    "model_registry.json": {
+      "bytes": 179041,
+      "sha256": "a6c311277f43f25fbf952fd6602267e8417472a27b12cacdd0244637f57fa51a"
+    },
+    "README.md": {
+      "bytes": 4459,
+      "sha256": "fd9d70dec87b6bb3c5d2a91927c57901897827ad0627399bfb333a997cf148ca"
+    },
+    "run_final_lighting.sh": {
+      "bytes": 395,
+      "sha256": "202b15a91856afc85ad6ae123e42773a869c01b4ce17cfff21516af1badcf432"
+    },
+    "shared_common_validation.py": {
+      "bytes": 23193,
+      "sha256": "819d59de2e17e466a11d4a99a3e547e8742f3937a1d6a0349299729b648d297d"
+    },
+    "upstream/saga_utils.py.source.txt": {
+      "bytes": 4137,
+      "sha256": "542701928faf848ffc7c30eb3444ca3c5b76a6123657692b59fe35a51309643b"
+    },
+    "verify_package.py": {
+      "bytes": 440,
+      "sha256": "7994a804a1d812446cf6c4d1a1d564f540f717689bd53e59b13c9459aec577fd"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "status": "RQ1_RQ2_primary_sources_crosschecked",
+  "sources": {
+    "RQ1": {
+      "path": "<LOCAL_SOURCE_PATH>",
+      "sha256": "9df271405eff266acd458d9588648627e7dc7d0c0ae74b561ca5c154f5b8d02d"
+    },
+    "RQ1_followup": {
+      "path": "<LOCAL_SOURCE_PATH>",
+      "sha256": "879730c2c69c04afbd62232cbade3dfef4f12521b7f469ca2e25f69b7cca025e"
+    },
+    "RQ2": {
+      "path": "<LOCAL_SOURCE_PATH>",
+      "sha256": "c1021b6bdb1a6aee0488ff6a158857b2ce19b56f049d3179c57a8888aa5db7d9"
+    },
+    "RQ1_training": {
+      "path": "<LOCAL_SOURCE_PATH>",
+      "sha256": "617b6eedea789b4405ac470f326667d8acbe19c447b0d8abd26ce7faff58e45c"
+    },
+    "mixed_training": {
+      "path": "<LOCAL_SOURCE_PATH>",
+      "sha256": "82278bda64fedef67652888bdbed9c5fe7a1f4d6b46a343d0f032e4773f02adf"
+    },
+    "RQ2_training": {
+      "path": "<LOCAL_SOURCE_PATH>",
+      "sha256": "7beb0f00b97af8a3db4fc4f78829babb4fc2acecae272169eab48c713481a86a"
+    }
+  },
+  "unique_trained_models": 18,
+  "independent_training_seeds_per_condition": 3,
+  "primary_rollouts": 7200,
+  "unique_initial_cases": 50,
+  "stage_tables": [
+    {
+      "stage": "RQ1",
+      "condition": "shuffled",
+      "label": "무작위",
+      "validation_mse_mean": 0.04337546775738398,
+      "validation_mse_seed_sd": 0.0012487471879595183,
+      "clean_success_rate": 0.7244444444444444,
+      "clean_seed_sd": 0.1286396056747227,
+      "dark_success_rate": 0.7733333333333333,
+      "dark_seed_sd": 0.07512951779723097
+    },
+    {
+      "stage": "RQ1",
+      "condition": "brightening",
+      "label": "점차 밝아짐",
+      "validation_mse_mean": 0.06943471245467663,
+      "validation_mse_seed_sd": 0.008152049661878455,
+      "clean_success_rate": 0.32666666666666666,
+      "clean_seed_sd": 0.21302060411560608,
+      "dark_success_rate": 0.19999999999999998,
+      "dark_seed_sd": 0.34641016151377546
+    },
+    {
+      "stage": "RQ1",
+      "condition": "darkening",
+      "label": "점차 어두워짐",
+      "validation_mse_mean": 0.22302279906968275,
+      "validation_mse_seed_sd": 0.029222835242314622,
+      "clean_success_rate": 0.0022222222222222222,
+      "clean_seed_sd": 0.0038490017945975053,
+      "dark_success_rate": 0.0,
+      "dark_seed_sd": 0.0
+    },
+    {
+      "stage": "RQ1_followup",
+      "condition": "shuffled",
+      "label": "무작위",
+      "validation_mse_mean": 0.04337546775738398,
+      "validation_mse_seed_sd": 0.0012487471879595183,
+      "clean_success_rate": 0.7155555555555556,
+      "clean_seed_sd": 0.14519463310150788,
+      "dark_success_rate": 0.7711111111111111,
+      "dark_seed_sd": 0.06938886664887108
+    },
+    {
+      "stage": "RQ1_followup",
+      "condition": "mixed_direction",
+      "label": "방향 혼합",
+      "validation_mse_mean": 0.05641191022781034,
+      "validation_mse_seed_sd": 0.011081587428966063,
+      "clean_success_rate": 0.7,
+      "clean_seed_sd": 0.06359594676112967,
+      "dark_success_rate": 0.7288888888888888,
+      "dark_seed_sd": 0.11744186899310056
+    },
+    {
+      "stage": "RQ2",
+      "condition": "sigma002",
+      "label": "표준편차 0.02",
+      "validation_mse_mean": 0.05473467481012145,
+      "validation_mse_seed_sd": 0.010822774537648716,
+      "clean_success_rate": 0.7355555555555556,
+      "clean_seed_sd": 0.13069614180028993,
+      "dark_success_rate": 0.72,
+      "dark_seed_sd": 0.0881917103688197
+    },
+    {
+      "stage": "RQ2",
+      "condition": "sigma005",
+      "label": "표준편차 0.05",
+      "validation_mse_mean": 0.04337546775738398,
+      "validation_mse_seed_sd": 0.0012487471879595183,
+      "clean_success_rate": 0.7222222222222223,
+      "clean_seed_sd": 0.13732901827093663,
+      "dark_success_rate": 0.78,
+      "dark_seed_sd": 0.07512951779723094
+    },
+    {
+      "stage": "RQ2",
+      "condition": "sigma010",
+      "label": "표준편차 0.10",
+      "validation_mse_mean": 0.05765830356006821,
+      "validation_mse_seed_sd": 0.019825252768498045,
+      "clean_success_rate": 0.7822222222222223,
+      "clean_seed_sd": 0.1020530000284892,
+      "dark_success_rate": 0.7888888888888889,
+      "dark_seed_sd": 0.12950046474963084
+    }
+  ],
+  "coefficient_mean_abs_step": {
+    "shuffled": 0.05033140920507711,
+    "brightening": 0.0037251206503764902,
+    "darkening": 0.0037251206503764902,
+    "mixed_direction": 0.0037251206553762027
+  },
+  "random_to_mixed_step_ratio": 13.511350063906615,
+  "repeated_same_control": [
+    {
+      "stage": "RQ1",
+      "clean": 0.7244444444444444,
+      "dark": 0.7733333333333333
+    },
+    {
+      "stage": "RQ1_followup",
+      "clean": 0.7155555555555556,
+      "dark": 0.7711111111111111
+    },
+    {
+      "stage": "RQ2",
+      "clean": 0.7222222222222223,
+      "dark": 0.78
+    }
+  ],
+  "diagnostic_episodes": 12,
+  "limits": [
+    "Separate evaluation batches must retain their own controls",
+    "18 models includes reused shuffled controls only once",
+    "7200 rollouts are not independent cases",
+    "Only coefficient marginals matched, not final image distributions",
+    "Temporal pattern/step size/task-phase exposure not separately identified",
+    "No RNN-specific mechanism or learned augmentation-search algorithm demonstrated"
+  ]
+}
