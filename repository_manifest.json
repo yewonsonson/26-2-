@@ -29,8 +29,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 1226,
-      "sha256": "29aa8330ffc5888b84b00ddc88228bd4886a866249c11b78e6f6a6d9db9ad81f"
+      "bytes": 1365,
+      "sha256": "c5b0fb96946a7701ea851d583d78e98cd5b9a5e94f1aa6500fdbe496906bb982"
     },
     {
       "path": "configs/rq1_template.json",
@@ -84,8 +84,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9018,
-      "sha256": "e61f303a2fae6406355f615f036431436d0905ee8e66f8b2a78a203c03df8efd"
+      "bytes": 9051,
+      "sha256": "9eba550b69b2188654b70ba11ed34ae7912ac4ba2e5b19483d9375d2b9f20911"
     },
     {
       "path": "requirements-analysis.txt",
